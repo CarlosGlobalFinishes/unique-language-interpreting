@@ -111,7 +111,12 @@ h1 em,h2 em{font-style:italic;color:var(--brass2);font-weight:400}
 .felt.clear .felt-st b{color:var(--brass2)}
 .felt.clear .felt-st .dot{background:var(--brass2);animation:none;box-shadow:none}
 .felt-line,.hero h1,.hl-big i{text-shadow:0 2px 30px rgba(6,18,13,.9),0 1px 3px rgba(6,18,13,.55)}
-.felt-st,.felt-who,.hl small,.hl-list,.hl-say{text-shadow:0 1px 12px rgba(6,18,13,.9)}
+.felt-st,.felt-who,.hl small,.hl-list,.hl-say{text-shadow:0 1px 12px rgba(6,18,13,.95),0 0 2px rgba(6,18,13,.8)}
+.hero .felt-who,.hero .hl small{color:var(--brass2);font-size:13.5px}
+.hero .felt-st{color:#F1EFE8}
+.hero .hl-list b{color:#E4E7EE}
+.hero .hl-list b.on{color:var(--brass2)}
+.hero .hl-say{color:#fff}
 .hero-copy{display:grid;grid-template-columns:1.05fr .95fr;column-gap:70px;align-items:start;border-top:1px solid var(--rule);padding-top:40px}
 .hero-copy>.eyebrow{grid-column:1;grid-row:1}
 .hero-copy>h1{grid-column:1;grid-row:2/span 3;font-size:clamp(36px,4.1vw,64px);line-height:1}
@@ -124,9 +129,9 @@ h1 em,h2 em{font-style:italic;color:var(--brass2);font-weight:400}
 .ways span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brass)}
 .hero{padding-top:112px!important;overflow:hidden;isolation:isolate}
 .hbg{position:absolute;z-index:-2;left:0;right:0;top:0;height:min(100%,112vh);overflow:hidden;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
-.hbg i{position:absolute;inset:0;background:center 38%/cover no-repeat;opacity:0;transition:opacity 1.6s ease;transform-origin:60% 40%;animation:hbg 38s ease-in-out infinite alternate}
+.hbg i{position:absolute;inset:0;background:center 38%/cover no-repeat;opacity:0;filter:brightness(.8) saturate(.9);transition:opacity 1.6s ease;transform-origin:60% 40%;animation:hbg 38s ease-in-out infinite alternate}
 .hbg i.on{opacity:1}
-.hero::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(6,18,13,.8) 0%,rgba(6,18,13,.52) 42%,rgba(6,18,13,.1) 78%,rgba(6,18,13,.04) 100%),linear-gradient(180deg,rgba(6,18,13,.55) 0%,rgba(6,18,13,.05) 22%,rgba(6,18,13,.1) 60%,rgba(6,18,13,.72) 100%)}
+.hero::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(6,18,13,.9) 0%,rgba(6,18,13,.8) 46%,rgba(6,18,13,.5) 74%,rgba(6,18,13,.24) 100%),linear-gradient(180deg,rgba(6,18,13,.55) 0%,rgba(6,18,13,.1) 22%,rgba(6,18,13,.15) 60%,rgba(6,18,13,.8) 100%)}
 @keyframes hbg{from{transform:scale(1.03)}to{transform:scale(1.12) translate(-1.2%,-1%)}}
 .cred{width:min(1168px,100% - 72px);margin:14px auto 0;font-size:10px;letter-spacing:.1em;opacity:.75}
 .hero-copy{padding-top:32px!important}
@@ -324,8 +329,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
   .ways span{padding:9px 12px;font-size:14.5px;gap:8px}
   .hl{order:5;margin-top:24px;padding-top:18px}
   .hero{padding-top:84px!important;padding-bottom:54px}
-  .hbg{height:760px}
-  .hero::after{background:linear-gradient(180deg,rgba(6,18,13,.72) 0%,rgba(6,18,13,.5) 30%,rgba(6,18,13,.72) 62%,rgba(6,18,13,.96) 100%)}
+  .hbg{height:350px}
+  .hero::after{background:linear-gradient(180deg,rgba(6,18,13,.66) 0,rgba(6,18,13,.56) 190px,rgba(6,18,13,0) 350px)}
   .cred{width:calc(100% - 44px)}
   .hero .wrap{gap:22px!important}
   .felt-who{margin-bottom:14px}
@@ -1287,7 +1292,7 @@ const FELT=(()=>{ const T=F||{}; const box=document.querySelector(".felt"), inn=
   let cw=0,ch=0; const size=()=>{ const d=Math.min(2,devicePixelRatio||1); cw=cv.clientWidth; ch=cv.clientHeight; cv.width=cw*d; cv.height=ch*d; cx.setTransform(d,0,0,d,0,0); };
   size(); addEventListener("resize",size);
   gsap.ticker.add(t=>{ if(scrollY>innerHeight*1.1||!cw) return; const c=W.calm, m=ch/2; cx.clearRect(0,0,cw,ch);
-    cx.lineWidth=1.6; cx.strokeStyle="rgb("+Math.round(224+(234-224)*c)+","+Math.round(87+(217-87)*c)+","+Math.round(79+(172-79)*c)+")"; cx.beginPath();
+    cx.lineWidth=2.4; cx.shadowColor="rgba(6,18,13,.9)"; cx.shadowBlur=6; cx.strokeStyle="rgb("+Math.round(224+(234-224)*c)+","+Math.round(87+(217-87)*c)+","+Math.round(79+(172-79)*c)+")"; cx.beginPath();
     for(let x=0;x<=cw;x+=3){ let n=0; for(const p of ph) n+=Math.sin(x*p[2]+t*p[1]*4+p[0]); n=n/ph.length*2.2+(Math.random()-.5)*.5;
       const y=m+(1-c)*n*ch*.36+c*Math.sin(x*.018-t*2.2)*ch*.26; x?cx.lineTo(x,y):cx.moveTo(x,y); } cx.stroke(); });
   if(T.sc){ build(T.sc[0][2]); state(false); }
