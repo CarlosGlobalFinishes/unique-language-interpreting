@@ -20,7 +20,9 @@
 }
 *{box-sizing:border-box}
 html.lenis,html.lenis body{height:auto}
-body{margin:0;background:var(--navy);color:var(--text);font-family:var(--sans);font-size:18px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+html{overflow-x:clip;max-width:100%}
+main,footer{overflow-x:clip}
+body{margin:0;background:var(--navy);color:var(--text);font-family:var(--sans);font-size:18px;line-height:1.65;overflow-x:clip;max-width:100%;-webkit-font-smoothing:antialiased}
 body::after{content:"";position:fixed;inset:0;z-index:80;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 a{color:inherit}
 ::selection{background:var(--brass);color:var(--ink)}
@@ -226,16 +228,20 @@ form .note.err{color:var(--ox);font-weight:600}
 footer{background:var(--paper);color:#6B6558;padding:26px 0 34px;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;border-top:1px solid rgba(21,24,31,.16);padding-top:22px}
 
+@media (max-width:380px){.brand span{display:none}}
 @media (max-width:900px){
   body{font-size:17px}
   .wrap{padding:0 22px}
   .nav a:not(.btn){display:none}
-  .nav{gap:12px}
-  .nav .btn{padding:10px 14px}
+  .nav{gap:8px;flex:none}
+  .nav .btn{padding:9px 11px;font-size:13px;letter-spacing:0}
+  .top .wrap{gap:8px}
+  .brand{gap:9px;min-width:0}
+  .lang button{padding:6px 5px;font-size:11.5px;letter-spacing:.08em}
   .brand small{display:none}
   .nav .btn .l{display:none} .nav .btn .s{display:inline}
   .top .wrap{min-height:72px}
-  .brand{font-size:19px} .brand svg{width:36px}
+  .brand{font-size:18px} .brand svg{width:34px}
   .hero{padding:112px 0 70px;min-height:0}
   .hero .wrap,.record .wrap,.ask .wrap{grid-template-columns:1fr;gap:44px}
   .sheet{font-size:12.5px;transform:rotate(1.2deg);padding-right:14px}
@@ -815,7 +821,8 @@ S1.show(S1.total+1); S2.show(S2.total+1);
 
   /* headings + small reveals */
   $$("section [data-split]").forEach(h=>gsap.from($$(".w>span",h),{yPercent:118,duration:1.1,stagger:.07,ease:"power4.out",scrollTrigger:{trigger:h,start:"top 86%"}}));
-  $$("section .eyebrow").forEach(el=>gsap.from(el,{opacity:0,x:-30,duration:.8,ease:"power3.out",scrollTrigger:{trigger:el,start:"top 90%"}}));
+  const PH=innerWidth<901;
+  $$("section .eyebrow").forEach(el=>gsap.from(el,{opacity:0,x:PH?0:-30,duration:.8,ease:"power3.out",scrollTrigger:{trigger:el,start:"top 90%"}}));
   $$("[data-rise]").forEach(el=>gsap.from(el,{opacity:0,y:30,duration:.9,ease:"power3.out",scrollTrigger:{trigger:el,start:"top 88%"}}));
 
   const mm = gsap.matchMedia();
@@ -850,7 +857,7 @@ S1.show(S1.total+1); S2.show(S2.total+1);
 
   /* about */
   gsap.from(".modes>div",{opacity:0,y:30,duration:.8,stagger:.14,ease:"power3.out",scrollTrigger:{trigger:".modes",start:"top 88%"}});
-  gsap.from(".creds li",{opacity:0,x:50,duration:.8,stagger:.09,ease:"power3.out",scrollTrigger:{trigger:".creds",start:"top 84%"}});
+  gsap.from(".creds li",{opacity:0,x:PH?0:50,y:PH?26:0,duration:.8,stagger:.09,ease:"power3.out",scrollTrigger:{trigger:".creds",start:"top 84%"}});
   $$(".frow").forEach(f=>{ const st={trigger:f,start:"top 92%"};
     gsap.from(f.querySelector("b"),{yPercent:70,opacity:0,duration:1,ease:"power4.out",scrollTrigger:st});
     gsap.from([f.querySelector("i"),f.querySelector("u")],{opacity:0,duration:.8,delay:.25,scrollTrigger:st}); });
@@ -859,7 +866,7 @@ S1.show(S1.total+1); S2.show(S2.total+1);
   $$(".lrow").forEach(r=>{
     const st={trigger:r,start:"top 86%"};
     gsap.from(r.querySelector("b"),{yPercent:60,opacity:0,duration:1.2,ease:"power4.out",scrollTrigger:st});
-    gsap.from(r.querySelector("span"),{x:60,opacity:0,duration:1.1,delay:.2,ease:"power3.out",scrollTrigger:st});
+    gsap.from(r.querySelector("span"),{x:PH?0:60,y:PH?20:0,opacity:0,duration:1.1,delay:.2,ease:"power3.out",scrollTrigger:st});
     gsap.from(r.querySelector("small"),{opacity:0,duration:.8,delay:.4,scrollTrigger:st});
   });
 
