@@ -84,46 +84,9 @@ h1 em,h2 em{font-style:italic;color:var(--brass2);font-weight:400}
 .cta{display:flex;flex-wrap:wrap;gap:26px;align-items:center}
 .tel{font-family:var(--serif);font-size:27px;text-decoration:none;color:var(--text);border-bottom:1px solid var(--rule);padding-bottom:2px}
 .tel:hover{color:var(--brass2)}
-.stage{perspective:1600px}
 .sheet{position:relative;background:var(--paper);color:#1A1A1A;font-family:var(--mono);font-size:15.5px;line-height:2.15;padding:26px 26px 30px 0;box-shadow:0 60px 120px -40px rgba(0,0,0,.85),0 0 0 1px rgba(0,0,0,.2);transform:rotateY(-13deg) rotateX(5deg) rotate(1.5deg);transform-style:preserve-3d}
 .sheet::before{content:"";position:absolute;left:58px;top:0;bottom:0;width:3px;border-left:1px solid #C9A9A9;border-right:1px solid #C9A9A9}
-.sheet .hd{display:flex;justify-content:space-between;padding-left:78px;font-size:11px;letter-spacing:.18em;color:#77705F;margin-bottom:10px}
-.row{display:grid;grid-template-columns:58px 44px 1fr;min-height:2.15em;white-space:pre-wrap}
-.row>i{font-style:normal;text-align:right;padding-right:16px;color:#9A927E}
-.row>b{font-weight:400;padding-left:20px}
-.row .who{color:var(--ox);font-weight:400}
-.row.int{background:linear-gradient(90deg,rgba(194,161,99,0) 58px,rgba(194,161,99,.2) 58px)}
-.row.off .who{visibility:hidden}
-.row.off{background:none!important}
-.car{display:inline-block;width:.55em;height:1.05em;background:#1A1A1A;vertical-align:-.16em;margin-left:1px;animation:blink .9s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.lens{position:relative;transform-style:preserve-3d}
-.lens-hd,.lens-ft{display:flex;align-items:center;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
-.lens-hd{margin-bottom:14px}.lens-ft{margin-top:14px}
-.lens-hd .lg{color:var(--brass2)}
-.lens-hd i{flex:1;height:1px;background:linear-gradient(90deg,var(--brass),rgba(194,161,99,.15))}
-.lens-box{position:relative;height:clamp(340px,50vh,500px);border:1px solid var(--rule);background:rgba(8,14,28,.55);overflow:hidden;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none;box-shadow:0 60px 120px -50px rgba(0,0,0,.9)}
-.lens-box::before,.lens-box::after{content:"";position:absolute;width:16px;height:16px;border:1px solid var(--brass);z-index:4;pointer-events:none}
-.lens-box::before{left:-1px;top:-1px;border-right:0;border-bottom:0}
-.lens-box::after{right:-1px;bottom:-1px;border-left:0;border-top:0}
-.glyph{position:absolute;right:-.06em;bottom:-.3em;font-family:var(--serif);font-size:clamp(260px,30vw,460px);line-height:1;color:rgba(194,161,99,.09);pointer-events:none}
-.lay{position:absolute;inset:0;display:flex;align-items:center;padding:0 clamp(26px,3.4vw,54px)}
-.lay p{margin:0;width:100%;font-family:var(--serif);font-weight:500;font-size:clamp(31px,3.5vw,56px);line-height:1.12;letter-spacing:-.01em}
-.lay.src{clip-path:inset(0 0 0 var(--p,0%));color:var(--brass2)}
-.lay.dst{clip-path:inset(0 calc(100% - var(--p,0%)) 0 0);color:#fff;background:linear-gradient(90deg,#1A2B52,#14213D)}
-.lay p.ar{font-family:"Noto Naskh Arabic",serif;line-height:1.5;letter-spacing:0}
-.lay p.ur{font-family:"Noto Nastaliq Urdu",serif;font-size:clamp(24px,2.7vw,42px);line-height:2.3;letter-spacing:0}
-.lay p.hi{font-family:"Noto Serif Devanagari",serif;font-size:clamp(27px,3vw,48px);line-height:1.4;letter-spacing:0}
-.lbar{position:absolute;top:0;bottom:0;left:var(--p,0%);width:0;z-index:3;pointer-events:none}
-.lbar::before{content:"";position:absolute;top:0;bottom:0;left:-1px;width:2px;background:var(--brass2);box-shadow:0 0 18px 2px rgba(230,211,163,.75)}
-.lbar::after{content:"";position:absolute;top:0;bottom:0;right:0;width:110px;background:linear-gradient(90deg,rgba(230,211,163,0),rgba(230,211,163,.16))}
-.lbar b{position:absolute;top:50%;left:0;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--ink);border:1px solid var(--brass2);display:grid;place-items:center;font:italic 500 25px/1 var(--serif);color:var(--brass2);padding-bottom:3px;box-sizing:border-box}
-.ticks{list-style:none;display:flex;gap:6px;margin:0;padding:0}
-.ticks li{width:18px;height:2px;background:var(--rule);transition:background .4s,width .4s}
-.ticks li.on{background:var(--brass2);width:34px}
-.hint{font-style:normal;color:var(--brass)}
-.record .hint{display:none}
-.record .lens-box{cursor:default}
 .urg{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:30px 0 0;font-size:16px;color:#C9CEDA}
 .urg a{color:var(--brass2);text-decoration:none;border-bottom:1px solid var(--brass);padding-bottom:1px}
 .dot{width:9px;height:9px;border-radius:50%;background:#E0574F;flex:none;box-shadow:0 0 0 0 rgba(224,87,79,.7);animation:pulse 1.8s infinite}
@@ -174,6 +137,11 @@ h1 em,h2 em{font-style:italic;color:var(--brass2);font-weight:400}
 .hl-big i[lang=ar]{font-family:"Noto Naskh Arabic",serif;font-style:normal;font-size:clamp(50px,6.2vw,98px);letter-spacing:0}
 .hl-big i[lang=pa],.hl-big i[lang=ur],.hl-big i[lang=skr],.hl-big i[lang=hno]{font-family:"Noto Nastaliq Urdu",serif;font-style:normal;font-size:clamp(40px,4.8vw,76px);letter-spacing:0;line-height:1.9}
 .hl-big i[lang=hi]{font-family:"Noto Serif Devanagari",serif;font-style:normal;font-size:clamp(46px,5.6vw,90px);letter-spacing:0;line-height:1.3}
+.hl-say{margin:0 0 14px;height:40px;display:flex;align-items:center;font-size:19px;color:#D7DBE5;white-space:nowrap;text-align:left}
+.hl-say[lang=ur],.hl-say[lang=pa]{font-family:"Noto Nastaliq Urdu",serif;font-size:18px}
+.hl-say[lang=ar]{font-family:"Noto Naskh Arabic",serif;font-size:22px}
+.hl-say[lang=hi]{font-family:"Noto Serif Devanagari",serif}
+.callbar{display:none}
 .hl-go{font:500 15.5px var(--sans);color:var(--ink);background:var(--brass);border:0;padding:15px 22px;cursor:pointer;white-space:nowrap;transition:background .3s}
 .hl-go:hover{background:var(--brass2)}
 .hl-go em{font-style:normal;margin-left:6px}
@@ -275,8 +243,6 @@ section{padding:140px 0;position:relative}
 .fl{list-style:none;display:flex;flex-wrap:wrap;gap:12px;margin:44px 0 0;padding:0}
 .fl li{font-family:var(--serif);font-size:clamp(21px,2vw,29px);line-height:1;padding:17px 28px;border:1px solid var(--rule);border-radius:2px;transition:background .4s,color .4s,border-color .4s}
 .fl li:hover{background:var(--brass);color:var(--ink);border-color:var(--brass)}
-.fnote{margin:30px 0 0;color:var(--mute);font-size:17px}
-.lnote{margin:44px 0 0;max-width:34em;color:#C9CEDA;font-size:20px}
 
 /* process */
 .how{background:var(--ink)}
@@ -338,26 +304,33 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
   .felt-who{font-size:10.5px;letter-spacing:.14em}
   .felt-st{font-size:15.5px}
   .hero-copy{display:flex;flex-direction:column;padding-top:30px}
-  .hero-copy>.cta{order:3;margin-top:26px}
-  .hero-copy>.urg{order:4;margin-top:22px}
-  .hl{order:5;margin-top:30px;padding-top:22px}
+  .hero-copy>.cta{order:3;margin-top:20px}
+  .hero-copy>.urg{order:4;margin-top:16px}
+  .hl{order:5;margin-top:24px;padding-top:18px}
+  .hero{padding-top:84px!important;padding-bottom:54px}
+  .hero .wrap{gap:22px!important}
+  .felt-who{margin-bottom:14px}
+  .felt-wave{height:42px;margin:8px 0 4px}
+  .hero-copy>.eyebrow{margin-bottom:14px}
+  .hl-say{height:38px;margin-bottom:10px;font-size:17.5px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;gap:1px;background:var(--rule);border-top:1px solid var(--brass);padding-bottom:env(safe-area-inset-bottom);transform:translateY(110%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+  .callbar.show{transform:none}
+  .callbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 10px;font:600 15px var(--sans);text-decoration:none;white-space:nowrap}
+  .cb-call{background:var(--ink);color:#fff}
+  .cb-call .dot{width:9px;height:9px;border-radius:50%;background:#E0574F;flex:none}
+  .cb-req{background:var(--brass);color:var(--ink)}
+  footer{padding-bottom:86px}
+  @media (max-width:360px){.callbar a{font-size:13.5px;gap:7px}}
   .hl-top{gap:4px 16px}
   .hl-big{flex:0 0 100%;min-width:0;height:96px}
   .hl-go{width:100%;margin-bottom:16px;text-align:center}
   .hl-list{gap:4px 16px}
-  .hero-copy{padding-top:30px!important}
+  .hero-copy{padding-top:22px!important}
   .hl small{width:100%}
   .hero-copy>.lead{order:6;margin:30px 0 0}
   .ow-en{font-size:clamp(38px,11vw,60px)}
-  .lens-box{height:300px}
-  .lens-hd,.lens-ft{font-size:10px;letter-spacing:.14em}
-  .lbar b{width:38px;height:38px;margin:-19px 0 0 -19px;font-size:21px}
   .sheet{font-size:12.5px;transform:rotate(1.2deg);padding-right:14px}
   .sheet::before{left:38px}
-  .sheet .hd{padding-left:52px;font-size:9.5px}
-  .row{grid-template-columns:38px 30px 1fr}
-  .row>i{padding-right:9px} .row>b{padding-left:12px}
-  .row.int{background:linear-gradient(90deg,rgba(194,161,99,0) 38px,rgba(194,161,99,.2) 38px)}
   .record .sheet{font-size:12.5px}
   .scroll{display:none}
   section{padding:84px 0}
@@ -437,7 +410,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
         <canvas class="felt-wave"></canvas>
         <p class="felt-st"><i class="dot"></i><b class="fs"></b><span class="fn"></span></p>
       </div></div>
-        <div class="hl"><div class="hl-top"><small>We interpret in</small><span class="hl-big"><i lang="uz">O‘zbekcha</i></span><button type="button" class="hl-go"><span>Request this language</span> <em>→</em></button></div><div class="hl-list"><b tabindex="0" role="button" data-n="O‘zbekcha" data-g="uz">Uzbek</b><b tabindex="0" role="button" data-n="Русский" data-g="ru">Russian</b><b tabindex="0" role="button" data-n="پنجابی" data-g="pa">Punjabi</b><b tabindex="0" role="button" data-n="اردو" data-g="ur">Urdu</b><b tabindex="0" role="button" data-n="हिन्दी" data-g="hi">Hindi</b><b tabindex="0" role="button" data-n="سرائیکی" data-g="skr">Saraiki</b><b tabindex="0" role="button" data-n="ہندکو" data-g="hno">Hindko</b><b tabindex="0" role="button" data-n="العربية" data-g="ar">Arabic</b><b tabindex="0" role="button" data-n="Español" data-g="es">Spanish</b><b tabindex="0" role="button" data-n="Français" data-g="fr">French</b><b tabindex="0" role="button" data-n="Тоҷикӣ" data-g="tg">Tajik</b><a href="#langs">A team, with an interpreter for each language</a></div></div>
+        <div class="hl"><div class="hl-top"><small>We interpret in</small><span class="hl-big"><i lang="uz">O‘zbekcha</i></span><button type="button" class="hl-go"><span>Request this language</span> <em>→</em></button></div><p class="hl-say"></p><div class="hl-list"><b tabindex="0" role="button" data-n="O‘zbekcha" data-g="uz">Uzbek</b><b tabindex="0" role="button" data-n="Русский" data-g="ru">Russian</b><b tabindex="0" role="button" data-n="پنجابی" data-g="pa">Punjabi</b><b tabindex="0" role="button" data-n="اردو" data-g="ur">Urdu</b><b tabindex="0" role="button" data-n="हिन्दी" data-g="hi">Hindi</b><b tabindex="0" role="button" data-n="سرائیکی" data-g="skr">Saraiki</b><b tabindex="0" role="button" data-n="ہندکو" data-g="hno">Hindko</b><b tabindex="0" role="button" data-n="العربية" data-g="ar">Arabic</b><b tabindex="0" role="button" data-n="Español" data-g="es">Spanish</b><b tabindex="0" role="button" data-n="Français" data-g="fr">French</b><b tabindex="0" role="button" data-n="Тоҷикӣ" data-g="tg">Tajik</b><a href="#langs">A team, with an interpreter for each language</a></div></div>
       <div class="hero-copy">
         <p class="eyebrow">Legal, medical, community and conference interpreting · New York</p>
         <h1 data-split>Every word exactly as it was <em>spoken.</em></h1>
@@ -601,6 +574,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
   </section>
 </main>
 
+<div class="callbar"><a class="cb-call" href="tel:+17185703424"><i class="dot"></i><span>Call now</span></a><a class="cb-req" href="#request">Request an interpreter</a></div>
 <footer>
   <div class="wrap">
     <span>© <span id="yr"></span> Unique Language Interpreting LLC</span>
@@ -742,6 +716,8 @@ uz:{
  '.more li:nth-child(9) b':"Tojik",
  '.hl b:nth-of-type(11)':"Tojik",
  '#req [name=language] option:nth-child(11)':"Tojik va ingliz",
+ '.cb-call span':"Qo‘ng‘iroq qilish",
+ '.cb-req':"Tarjimon chaqirish",
  'footer .wrap>span:last-child':"O‘zbek · Rus · Ingliz — Nyu-York"
 },
 ru:{
@@ -849,6 +825,8 @@ ru:{
  '.more li:nth-child(9) b':"Таджикский",
  '.hl b:nth-of-type(11)':"Таджикский",
  '#req [name=language] option:nth-child(11)':"Таджикский и английский",
+ '.cb-call span':"Позвонить",
+ '.cb-req':"Вызвать переводчика",
  'footer .wrap>span:last-child':"Узбекский · Русский · Английский — Нью-Йорк"
 },
 es:{
@@ -1002,6 +980,8 @@ es:{
  '.more li:nth-child(9) b':"Tayiko",
  '.hl b:nth-of-type(11)':"Tayiko",
  '#req [name=language] option:nth-child(11)':"Tayiko e inglés",
+ '.cb-call span':"Llamar ahora",
+ '.cb-req':"Solicitar",
  'footer .wrap>span:last-child':"Uzbeko · Ruso · Inglés — Nueva York"
 },
 fr:{
@@ -1155,6 +1135,8 @@ fr:{
  '.more li:nth-child(9) b':"Tadjik",
  '.hl b:nth-of-type(11)':"Tadjik",
  '#req [name=language] option:nth-child(11)':"Tadjik et anglais",
+ '.cb-call span':"Appeler",
+ '.cb-req':"Demander",
  'footer .wrap>span:last-child':"Ouzbek · Russe · Anglais — New York"
 }};
 let LANG="en"; try{ LANG=new URLSearchParams(location.search).get("lang")||localStorage.getItem("uli-lang")||"en"; }catch(e){}
@@ -1276,13 +1258,18 @@ const OW=(()=>{ const el=document.querySelector("#ow"), miss=el.querySelector(".
   /* intro, then hero */
   const st1={n:0};
   if(innerWidth<901) $(".urg").after($(".hl"));
-  (function(){ const bs=$$(".hl-list b"), big=$(".hl-big i"), sel=$("#req [name=language]"); if(!bs.length||!big) return;
+  (function(){ const bar=$(".callbar"), rq=$("#request"); if(!bar) return; let near=false;
+    if(rq&&"IntersectionObserver" in window) new IntersectionObserver(e=>{ near=e[0].isIntersecting; t(); },{rootMargin:"0px 0px -30% 0px"}).observe(rq);
+    const t=()=>bar.classList.toggle("show",scrollY>520&&!near); addEventListener("scroll",t,{passive:true}); t(); })();
+  (function(){ const SAY={uz:"Biz sizning tilingizda gaplashamiz.",ru:"Мы говорим на вашем языке.",pa:"اسیں تہاڈی زبان بولدے آں۔",ur:"ہم آپ کی زبان بولتے ہیں۔",hi:"हम आपकी भाषा बोलते हैं।",ar:"نتحدث لغتكم.",es:"Hablamos su idioma.",fr:"Nous parlons votre langue.",tg:"Мо бо забони шумо гап мезанем.",en:"We speak your language."};
+    const say=$(".hl-say"), put=()=>{ const g=bs[k].dataset.g; const own=SAY[g]; say.textContent=""; const sp=document.createElement("span"); sp.dir="auto"; sp.textContent=own||SAY[LANG]||SAY.en; say.appendChild(sp); say.lang=own?g:LANG; };
+    const bs=$$(".hl-list b"), big=$(".hl-big i"), sel=$("#req [name=language]"); if(!bs.length||!big) return;
     let k=0, timer=null, busy=null;
     const show=(n,fast)=>{ k=(n+bs.length)%bs.length; bs.forEach((b,i)=>b.classList.toggle("on",i===k));
       if(busy) busy.kill();
-      busy=gsap.timeline().to(big,{yPercent:-45,opacity:0,filter:"blur(10px)",duration:fast?.16:.34,ease:"power2.in"})
-        .add(()=>{ big.textContent=bs[k].dataset.n; big.lang=bs[k].dataset.g; })
-        .fromTo(big,{yPercent:45,opacity:0,filter:"blur(10px)"},{yPercent:0,opacity:1,filter:"blur(0px)",duration:.55,ease:"power3.out"}); };
+      busy=gsap.timeline().to(say,{opacity:0,duration:.2},0).to(big,{yPercent:-45,opacity:0,filter:"blur(10px)",duration:fast?.16:.34,ease:"power2.in"})
+        .add(()=>{ big.textContent=bs[k].dataset.n; big.lang=bs[k].dataset.g; put(); })
+        .fromTo(big,{yPercent:45,opacity:0,filter:"blur(10px)"},{yPercent:0,opacity:1,filter:"blur(0px)",duration:.55,ease:"power3.out"}).to(say,{opacity:1,duration:.5},"-=.3"); };
     const run=()=>{ clearInterval(timer); timer=setInterval(()=>show(k+1),2100); };
     const pick=i=>{ if(sel) sel.selectedIndex=i; };
     bs.forEach((b,i)=>{ const f=()=>{ show(i,true); pick(i); run(); }; b.addEventListener("click",f); b.addEventListener("mouseenter",()=>{ if(i!==k){ show(i,true); run(); } }); b.addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); f(); } }); });
@@ -1290,7 +1277,7 @@ const OW=(()=>{ const el=document.querySelector("#ow"), miss=el.querySelector(".
     $(".hl-go").addEventListener("click",()=>go(k));
     $$("#langs .lrow").forEach((el,i)=>el.addEventListener("click",()=>go(i)));
     $$(".more li").forEach((el,i)=>el.addEventListener("click",()=>go(i+2)));
-    bs[0].classList.add("on"); run(); })();
+    bs[0].classList.add("on"); put(); run(); })();
   gsap.set(".hero .w>span",{yPercent:118});
   gsap.set([".hero .eyebrow",".lead",".cta>*",".urg",".hl",".scroll"],{opacity:0,y:24});
   gsap.set(".felt",{opacity:0,y:60});
