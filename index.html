@@ -166,11 +166,23 @@ h1 em,h2 em{font-style:italic;color:var(--brass2);font-weight:400}
 .ow-en{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(44px,6vw,92px);line-height:1;letter-spacing:-.015em;white-space:nowrap}
 .ow-miss{display:inline-block;overflow:hidden;width:0;vertical-align:bottom;white-space:pre;font-style:italic;color:var(--brass2)}
 .ow-foot{margin:34px 0 0;font-size:18px;color:#B9C0CE}
-.hl{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 22px;margin:0;padding-top:24px;border-top:1px solid var(--rule)}
-.hl small{font-family:var(--mono);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-right:6px}
-.hl b{font-family:var(--serif);font-weight:500;font-size:clamp(22px,2.1vw,31px);line-height:1.1;color:#fff}
-.hl b.p{color:var(--brass2)}
-.hl a{font-size:15.5px;color:var(--brass2);text-decoration:none;border-bottom:1px solid var(--brass);padding-bottom:1px}
+.hl{margin:0;padding-top:26px;border-top:1px solid var(--rule)}
+.hl-top{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.hl small{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);white-space:nowrap}
+.hl-big{flex:1;min-width:260px;height:clamp(92px,9.4vw,150px);display:flex;align-items:center}
+.hl-big i{display:block;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(58px,7.4vw,118px);line-height:1;letter-spacing:-.02em;color:var(--brass2);white-space:nowrap;will-change:transform,opacity}
+.hl-big i[lang=ar]{font-family:"Noto Naskh Arabic",serif;font-style:normal;font-size:clamp(50px,6.2vw,98px);letter-spacing:0}
+.hl-big i[lang=pa],.hl-big i[lang=ur],.hl-big i[lang=skr],.hl-big i[lang=hno]{font-family:"Noto Nastaliq Urdu",serif;font-style:normal;font-size:clamp(40px,4.8vw,76px);letter-spacing:0;line-height:1.9}
+.hl-big i[lang=hi]{font-family:"Noto Serif Devanagari",serif;font-style:normal;font-size:clamp(46px,5.6vw,90px);letter-spacing:0;line-height:1.3}
+.hl-go{font:500 15.5px var(--sans);color:var(--ink);background:var(--brass);border:0;padding:15px 22px;cursor:pointer;white-space:nowrap;transition:background .3s}
+.hl-go:hover{background:var(--brass2)}
+.hl-go em{font-style:normal;margin-left:6px}
+.hl-list{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;margin-top:6px}
+.hl-list b{font-family:var(--serif);font-weight:500;font-size:clamp(21px,1.9vw,28px);line-height:1.3;color:#AEB6C6;cursor:pointer;border-bottom:1px solid transparent;transition:color .35s,border-color .35s}
+.hl-list b:hover{color:#fff}
+.hl-list b.on{color:var(--brass2);border-bottom-color:var(--brass)}
+.hl-list a{font-size:15px;color:var(--mute);text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:1px}
+.more li,.lrow{cursor:pointer}
 .lmore-n{margin:30px 0 0;font-size:19px;color:#C9CEDA;max-width:36em}
 .lmore-n a{color:var(--brass2);text-decoration:none;border-bottom:1px solid var(--brass)}
 .cap{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-top:26px;text-align:right}
@@ -255,7 +267,7 @@ section{padding:140px 0;position:relative}
 .more li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:26px 26px 24px 0;border-bottom:1px solid var(--rule);transition:padding .5s cubic-bezier(.2,.8,.2,1)}
 .more li:not(:nth-child(3n+1)){padding-left:26px;border-left:1px solid var(--rule)}
 .more b{font-family:var(--serif);font-weight:500;font-size:clamp(34px,4vw,62px);line-height:1;letter-spacing:-.01em;transition:color .4s}
-.more span{font-size:clamp(20px,1.8vw,27px);color:var(--brass2);white-space:nowrap}
+.more span{font-size:clamp(24px,2.5vw,38px);color:var(--brass2);white-space:nowrap}
 .more li:hover b{color:var(--brass2)}
 .fields{margin-top:120px}
 .fmain{font-family:var(--serif);font-weight:500;font-size:clamp(46px,8vw,132px);line-height:.92;letter-spacing:-.02em;overflow:hidden;padding-bottom:.12em}
@@ -328,7 +340,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
   .hero-copy{display:flex;flex-direction:column;padding-top:30px}
   .hero-copy>.cta{order:3;margin-top:26px}
   .hero-copy>.urg{order:4;margin-top:22px}
-  .hl{order:5;margin-top:30px;padding-top:22px;gap:6px 16px}
+  .hl{order:5;margin-top:30px;padding-top:22px}
+  .hl-top{gap:4px 16px}
+  .hl-big{flex:0 0 100%;min-width:0;height:96px}
+  .hl-go{width:100%;margin-bottom:16px;text-align:center}
+  .hl-list{gap:4px 16px}
   .hero-copy{padding-top:30px!important}
   .hl small{width:100%}
   .hero-copy>.lead{order:6;margin:30px 0 0}
@@ -421,7 +437,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
         <canvas class="felt-wave"></canvas>
         <p class="felt-st"><i class="dot"></i><b class="fs"></b><span class="fn"></span></p>
       </div></div>
-        <p class="hl"><small>Languages</small><b>Uzbek</b><b>Russian</b><b class="p">Punjabi</b><b class="p">Urdu</b><b class="p">Hindi</b><b class="p">Saraiki</b><b class="p">Hindko</b><b class="p">Arabic</b><b class="p">Spanish</b><b class="p">French</b><a href="#langs">and more, through partner interpreters</a></p>
+        <div class="hl"><div class="hl-top"><small>We interpret in</small><span class="hl-big"><i lang="uz">O‘zbekcha</i></span><button type="button" class="hl-go"><span>Request this language</span> <em>→</em></button></div><div class="hl-list"><b tabindex="0" role="button" data-n="O‘zbekcha" data-g="uz">Uzbek</b><b tabindex="0" role="button" data-n="Русский" data-g="ru">Russian</b><b tabindex="0" role="button" data-n="پنجابی" data-g="pa">Punjabi</b><b tabindex="0" role="button" data-n="اردو" data-g="ur">Urdu</b><b tabindex="0" role="button" data-n="हिन्दी" data-g="hi">Hindi</b><b tabindex="0" role="button" data-n="سرائیکی" data-g="skr">Saraiki</b><b tabindex="0" role="button" data-n="ہندکو" data-g="hno">Hindko</b><b tabindex="0" role="button" data-n="العربية" data-g="ar">Arabic</b><b tabindex="0" role="button" data-n="Español" data-g="es">Spanish</b><b tabindex="0" role="button" data-n="Français" data-g="fr">French</b><a href="#langs">and more, through partner interpreters</a></div></div>
       <div class="hero-copy">
         <p class="eyebrow">Legal, medical, community and conference interpreting · New York</p>
         <h1 data-split>Every word exactly as it was <em>spoken.</em></h1>
@@ -705,7 +721,7 @@ uz:{
  '.ow-a':"Aytilgan gap",
  '.ow-foot':"Bitta so‘z tushib qoldi. Ish butunlay boshqacha.",
  '.nav a[href=\"#langs\"]':"Tillar",
- '.hl small':"Tillar",
+ '.hl small':"Biz tarjima qiladigan tillar",
  '.hl b:nth-of-type(1)':"O‘zbek",
  '.hl b:nth-of-type(2)':"Rus",
  '.hl b:nth-of-type(3)':"Panjob",
@@ -722,6 +738,7 @@ uz:{
  '.hl b:nth-of-type(10)':"Fransuz",
  '#req [name=language] option:nth-child(9)':"Ispan va ingliz",
  '#req [name=language] option:nth-child(10)':"Fransuz va ingliz",
+ '.hl-go span':"Shu tilda tarjimon so‘rash",
  'footer .wrap>span:last-child':"O‘zbek · Rus · Ingliz — Nyu-York"
 },
 ru:{
@@ -808,7 +825,7 @@ ru:{
  '.ow-a':"Что было сказано",
  '.ow-foot':"Одно пропущенное слово. Совсем другое дело.",
  '.nav a[href=\"#langs\"]':"Языки",
- '.hl small':"Языки",
+ '.hl small':"Мы переводим",
  '.hl b:nth-of-type(1)':"Узбекский",
  '.hl b:nth-of-type(2)':"Русский",
  '.hl b:nth-of-type(3)':"Панджаби",
@@ -825,6 +842,7 @@ ru:{
  '.hl b:nth-of-type(10)':"Французский",
  '#req [name=language] option:nth-child(9)':"Испанский и английский",
  '#req [name=language] option:nth-child(10)':"Французский и английский",
+ '.hl-go span':"Заказать этот язык",
  'footer .wrap>span:last-child':"Узбекский · Русский · Английский — Нью-Йорк"
 },
 es:{
@@ -961,7 +979,7 @@ es:{
  '#req .chk span':"Esta es una emergencia o una solicitud de último momento",
  '.ow-a':"Lo que se dijo",
  '.ow-foot':"Falta una palabra. Un caso distinto.",
- '.hl small':"Idiomas",
+ '.hl small':"Interpretamos en",
  '.hl b:nth-of-type(1)':"Uzbeko",
  '.hl b:nth-of-type(2)':"Ruso",
  '.hl b:nth-of-type(3)':"Punjabi",
@@ -974,6 +992,7 @@ es:{
  '.hl b:nth-of-type(10)':"Francés",
  '.hl a':"y más, a través de intérpretes asociados",
  '.lmore-n':"¿Necesita un idioma que no está en esta lista? <a href='#request'>Pregúntenos.</a> Trabajamos con intérpretes asociados en muchos otros idiomas.",
+ '.hl-go span':"Solicitar este idioma",
  'footer .wrap>span:last-child':"Uzbeko · Ruso · Inglés — Nueva York"
 },
 fr:{
@@ -1110,7 +1129,7 @@ fr:{
  '#req .chk span':"Il s’agit d’une urgence ou d’une demande de dernière minute",
  '.ow-a':"Ce qui a été dit",
  '.ow-foot':"Un mot manquant. Une autre affaire.",
- '.hl small':"Langues",
+ '.hl small':"Nous interprétons en",
  '.hl b:nth-of-type(1)':"Ouzbek",
  '.hl b:nth-of-type(2)':"Russe",
  '.hl b:nth-of-type(3)':"Pendjabi",
@@ -1123,6 +1142,7 @@ fr:{
  '.hl b:nth-of-type(10)':"Français",
  '.hl a':"et d’autres, grâce à nos interprètes partenaires",
  '.lmore-n':"Besoin d’une langue qui n’est pas dans cette liste ? <a href='#request'>Demandez-nous.</a> Nous travaillons avec des interprètes partenaires dans bien d’autres langues.",
+ '.hl-go span':"Demander cette langue",
  'footer .wrap>span:last-child':"Ouzbek · Russe · Anglais — New York"
 }};
 let LANG="en"; try{ LANG=new URLSearchParams(location.search).get("lang")||localStorage.getItem("uli-lang")||"en"; }catch(e){}
@@ -1244,6 +1264,21 @@ const OW=(()=>{ const el=document.querySelector("#ow"), miss=el.querySelector(".
   /* intro, then hero */
   const st1={n:0};
   if(innerWidth<901) $(".urg").after($(".hl"));
+  (function(){ const bs=$$(".hl-list b"), big=$(".hl-big i"), sel=$("#req [name=language]"); if(!bs.length||!big) return;
+    let k=0, timer=null, busy=null;
+    const show=(n,fast)=>{ k=(n+bs.length)%bs.length; bs.forEach((b,i)=>b.classList.toggle("on",i===k));
+      if(busy) busy.kill();
+      busy=gsap.timeline().to(big,{yPercent:-45,opacity:0,filter:"blur(10px)",duration:fast?.16:.34,ease:"power2.in"})
+        .add(()=>{ big.textContent=bs[k].dataset.n; big.lang=bs[k].dataset.g; })
+        .fromTo(big,{yPercent:45,opacity:0,filter:"blur(10px)"},{yPercent:0,opacity:1,filter:"blur(0px)",duration:.55,ease:"power3.out"}); };
+    const run=()=>{ clearInterval(timer); timer=setInterval(()=>show(k+1),2100); };
+    const pick=i=>{ if(sel) sel.selectedIndex=i; };
+    bs.forEach((b,i)=>{ const f=()=>{ show(i,true); pick(i); run(); }; b.addEventListener("click",f); b.addEventListener("mouseenter",()=>{ if(i!==k){ show(i,true); run(); } }); b.addEventListener("keydown",e=>{ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); f(); } }); });
+    const go=i=>{ pick(i); const a=$(".hero .btn.solid"); if(a) a.click(); };
+    $(".hl-go").addEventListener("click",()=>go(k));
+    $$("#langs .lrow").forEach((el,i)=>el.addEventListener("click",()=>go(i)));
+    $$(".more li").forEach((el,i)=>el.addEventListener("click",()=>go(i+2)));
+    bs[0].classList.add("on"); run(); })();
   gsap.set(".hero .w>span",{yPercent:118});
   gsap.set([".hero .eyebrow",".lead",".cta>*",".urg",".hl",".scroll"],{opacity:0,y:24});
   gsap.set(".felt",{opacity:0,y:60});
@@ -1264,7 +1299,7 @@ const OW=(()=>{ const el=document.querySelector("#ow"), miss=el.querySelector(".
     .add(()=>FELT.run(),2.5);
 
   /* hero sheet follows the pointer, and lays flat as you scroll away */
-  gsap.to(".hero-copy",{yPercent:-10,opacity:.15,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
+  if(innerWidth>900) gsap.to(".hero-copy",{yPercent:-10,opacity:.15,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
 
   gsap.to(".prog",{scaleX:1,ease:"none",scrollTrigger:{start:0,end:"max",scrub:.3}});
   ScrollTrigger.create({start:0,end:"max",onUpdate:s=>{ if(tl.time()<3.4) return;
