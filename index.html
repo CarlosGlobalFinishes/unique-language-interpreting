@@ -6,10 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unique Language Interpreting LLC | Uzbek, Russian, Punjabi, Urdu, Hindi and Arabic interpreters, New York</title>
 <meta name="description" content="Unique Language Interpreting LLC: Uzbek, Russian, Punjabi, Urdu, Hindi, Saraiki, Hindko and Arabic interpreters for courts, hospitals, schools and public offices in New York.">
-<meta name="keywords" content="Uzbek interpreter New York, Russian interpreter New York, Punjabi interpreter New York, Urdu interpreter, Hindi interpreter, Saraiki interpreter, Hindko interpreter, Arabic interpreter, court interpreter, medical interpreter, legal interpreter NYC, immigration translation services, birth certificate translation, marriage certificate translation, virtual deposition interpreter, IME interpreter, independent medical examination interpreter, children’s center interpreter, Uzbek to English translation, Russian to English translation">
+<meta name="keywords" content="Uzbek interpreter New York, Russian interpreter New York, Punjabi interpreter New York, Urdu interpreter, Hindi interpreter, Saraiki interpreter, Hindko interpreter, Arabic interpreter, court interpreter, medical interpreter, legal interpreter NYC, emergency interpreter New York, last-minute interpreter, same-day interpreter, immigration translation services, birth certificate translation, marriage certificate translation, virtual deposition interpreter, IME interpreter, independent medical examination interpreter, children’s center interpreter, Uzbek to English translation, Russian to English translation">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Hanken+Grotesk:wght@400;500;600&family=PT+Mono&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Hanken+Grotesk:wght@400;500;600&family=PT+Mono&family=Noto+Naskh+Arabic:wght@500&family=Noto+Nastaliq+Urdu:wght@500&family=Noto+Serif+Devanagari:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#080E1C; --navy:#0D172C; --navy2:#14213D; --rule:rgba(194,161,99,.28);
@@ -97,6 +97,44 @@ h1 em,h2 em{font-style:italic;color:var(--brass2);font-weight:400}
 .row.off{background:none!important}
 .car{display:inline-block;width:.55em;height:1.05em;background:#1A1A1A;vertical-align:-.16em;margin-left:1px;animation:blink .9s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
+.lens{position:relative;transform-style:preserve-3d}
+.lens-hd,.lens-ft{display:flex;align-items:center;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.lens-hd{margin-bottom:14px}.lens-ft{margin-top:14px}
+.lens-hd .lg{color:var(--brass2)}
+.lens-hd i{flex:1;height:1px;background:linear-gradient(90deg,var(--brass),rgba(194,161,99,.15))}
+.lens-box{position:relative;height:clamp(340px,50vh,500px);border:1px solid var(--rule);background:rgba(8,14,28,.55);overflow:hidden;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none;box-shadow:0 60px 120px -50px rgba(0,0,0,.9)}
+.lens-box::before,.lens-box::after{content:"";position:absolute;width:16px;height:16px;border:1px solid var(--brass);z-index:4;pointer-events:none}
+.lens-box::before{left:-1px;top:-1px;border-right:0;border-bottom:0}
+.lens-box::after{right:-1px;bottom:-1px;border-left:0;border-top:0}
+.glyph{position:absolute;right:-.06em;bottom:-.3em;font-family:var(--serif);font-size:clamp(260px,30vw,460px);line-height:1;color:rgba(194,161,99,.09);pointer-events:none}
+.lay{position:absolute;inset:0;display:flex;align-items:center;padding:0 clamp(26px,3.4vw,54px)}
+.lay p{margin:0;width:100%;font-family:var(--serif);font-weight:500;font-size:clamp(31px,3.5vw,56px);line-height:1.12;letter-spacing:-.01em}
+.lay.src{clip-path:inset(0 0 0 var(--p,0%));color:var(--brass2)}
+.lay.dst{clip-path:inset(0 calc(100% - var(--p,0%)) 0 0);color:#fff;background:linear-gradient(90deg,#1A2B52,#14213D)}
+.lay p.ar{font-family:"Noto Naskh Arabic",serif;line-height:1.5;letter-spacing:0}
+.lay p.ur{font-family:"Noto Nastaliq Urdu",serif;font-size:clamp(24px,2.7vw,42px);line-height:2.3;letter-spacing:0}
+.lay p.hi{font-family:"Noto Serif Devanagari",serif;font-size:clamp(27px,3vw,48px);line-height:1.4;letter-spacing:0}
+.lbar{position:absolute;top:0;bottom:0;left:var(--p,0%);width:0;z-index:3;pointer-events:none}
+.lbar::before{content:"";position:absolute;top:0;bottom:0;left:-1px;width:2px;background:var(--brass2);box-shadow:0 0 18px 2px rgba(230,211,163,.75)}
+.lbar::after{content:"";position:absolute;top:0;bottom:0;right:0;width:110px;background:linear-gradient(90deg,rgba(230,211,163,0),rgba(230,211,163,.16))}
+.lbar b{position:absolute;top:50%;left:0;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--ink);border:1px solid var(--brass2);display:grid;place-items:center;font:italic 500 25px/1 var(--serif);color:var(--brass2);padding-bottom:3px;box-sizing:border-box}
+.ticks{list-style:none;display:flex;gap:6px;margin:0;padding:0}
+.ticks li{width:18px;height:2px;background:var(--rule);transition:background .4s,width .4s}
+.ticks li.on{background:var(--brass2);width:34px}
+.hint{font-style:normal;color:var(--brass)}
+.record .hint{display:none}
+.record .lens-box{cursor:default}
+.urg{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:30px 0 0;font-size:16px;color:#C9CEDA}
+.urg a{color:var(--brass2);text-decoration:none;border-bottom:1px solid var(--brass);padding-bottom:1px}
+.dot{width:9px;height:9px;border-radius:50%;background:#E0574F;flex:none;box-shadow:0 0 0 0 rgba(224,87,79,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(224,87,79,0)}100%{box-shadow:0 0 0 0 rgba(224,87,79,0)}}
+.urgbox{margin:34px 0 6px;padding:22px 24px;border:1px solid var(--ox);background:rgba(122,35,49,.06)}
+.urgbox small{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ox)}
+.urgbox a{display:inline-block;font-family:var(--serif);font-weight:600;font-size:clamp(30px,3vw,42px);line-height:1.1;color:#15181F;text-decoration:none;margin:10px 0 6px}
+.urgbox a:hover{color:var(--ox)}
+.urgbox p{margin:0;font-size:16px;color:#4A505C}
+#req label.chk{display:flex;align-items:center;gap:12px;cursor:pointer}
+#req label.chk input{width:20px;height:20px;flex:none;margin:0;padding:0;accent-color:var(--ox)}
 .cap{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-top:26px;text-align:right}
 .scroll{position:absolute;left:36px;bottom:30px;font-family:var(--mono);font-size:11px;letter-spacing:.24em;color:var(--mute);display:flex;align-items:center;gap:14px}
 .scroll i{display:block;width:70px;height:1px;background:var(--rule);position:relative;overflow:hidden}
@@ -244,6 +282,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
   .brand{font-size:18px} .brand svg{width:34px}
   .hero{padding:112px 0 70px;min-height:0}
   .hero .wrap,.record .wrap,.ask .wrap{grid-template-columns:1fr;gap:44px}
+  .lens-box{height:300px}
+  .lens-hd,.lens-ft{font-size:10px;letter-spacing:.14em}
+  .lbar b{width:38px;height:38px;margin:-19px 0 0 -19px;font-size:21px}
   .sheet{font-size:12.5px;transform:rotate(1.2deg);padding-right:14px}
   .sheet::before{left:38px}
   .sheet .hd{padding-left:52px;font-size:9.5px}
@@ -330,10 +371,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
           <a class="btn solid mag" href="#request">Request an interpreter <span class="ar"></span></a>
           <a class="tel" data-tel href="tel:+17185703424">(718) 570-3424</a>
         </div>
+        <p class="urg"><i class="dot"></i><span>Emergency or last-minute request?</span> <a href="tel:+17185703424">Call now</a></p>
       </div>
       <div class="stage" aria-hidden="true">
-        <div class="sheet" id="sheet1"><div class="hd"><span>PROCEEDINGS</span><span>UZBEK — ENGLISH</span></div><div class="rows"></div></div>
-        <div class="cap">Sample exchange, for illustration</div>
+        <div class="lens" id="lens1"><div class="lens-hd"><span class="lg"></span><i></i><span class="to">English</span></div><div class="lens-box"><div class="glyph"></div><div class="lay src"><p></p></div><div class="lay dst"><p lang="en"></p></div><div class="lbar"><b>U</b></div></div><div class="lens-ft"><span class="wh"></span><em class="hint">Drag the line</em><ol class="ticks"></ol></div></div>
+        <div class="cap">Sample sentences, for illustration</div>
       </div>
     </div>
     <div class="scroll" aria-hidden="true"><i></i>SCROLL</div>
@@ -398,8 +440,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
         </ul>
       </div>
       <div aria-hidden="true">
-        <div class="sheet" id="sheet2"><div class="hd"><span>PROCEEDINGS</span><span>RUSSIAN — ENGLISH</span></div><div class="rows"></div></div>
-        <div class="cap">Sample exchange, for illustration</div>
+        <div class="lens" id="lens2"><div class="lens-hd"><span class="lg"></span><i></i><span class="to">English</span></div><div class="lens-box"><div class="glyph"></div><div class="lay src"><p></p></div><div class="lay dst"><p lang="en"></p></div><div class="lbar"><b>U</b></div></div><div class="lens-ft"><span class="wh"></span><em class="hint">Drag the line</em><ol class="ticks"></ol></div></div>
+        <div class="cap">Sample sentences, for illustration</div>
       </div>
     </div>
   </section>
@@ -462,6 +504,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
         <p class="eyebrow">Request</p>
         <h2 data-split>Book an <em>interpreter.</em></h2>
         <p data-rise>Attorneys, courts, agencies and families can all write here. Uzbek, Russian or English, whichever is easier.</p>
+        <div class="urgbox" data-rise><small><i class="dot"></i><span>Emergency or last-minute</span></small><a href="tel:+17185703424">(718) 570-3424</a><p>If the hearing, appointment or interview is today or tomorrow, call instead of writing.</p></div>
         <ul class="reach">
           <li><small>Phone</small><span data-fill="phone"></span></li>
           <li><small>Email</small><span data-fill="email"></span></li>
@@ -478,6 +521,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
           <select name="service"><option>Court hearing or trial</option><option>Federal proceeding</option><option>Asylum or immigration interview</option><option>Medical appointment</option><option>Immigration document translation (birth or marriage certificate)</option><option>Other document translation</option><option>Audio or recording translation</option><option>Virtual deposition</option><option>Independent medical examination (IME)</option><option>Children’s center</option><option>Other</option></select>
         </label>
         <label class="full">Date, time and place<textarea name="details"></textarea></label>
+        <label class="chk full"><input type="checkbox" name="urgent"><span>This is an emergency or last-minute request</span></label>
         <button class="btn mag" type="submit">Send request <span class="ar"></span></button>
         <p class="note" id="msg" role="status">Every request gets an answer.</p>
       </form>
@@ -602,6 +646,14 @@ uz:{
  '#req [name=language] option:nth-child(6)':"Saroyki va ingliz",
  '#req [name=language] option:nth-child(7)':"Hindko va ingliz",
  '#req [name=language] option:nth-child(8)':"Arab va ingliz",
+ '#lens1 .hint':"Chiziqni suring",
+ '#lens1 .to':"Ingliz",
+ '#lens2 .to':"Ingliz",
+ '.urg span':"Shoshilinch yoki so‘nggi daqiqadagi so‘rovmi?",
+ '.urg a':"Hozir qo‘ng‘iroq qiling",
+ '.urgbox small span':"Shoshilinch yoki so‘nggi daqiqada",
+ '.urgbox p':"Majlis, qabul yoki suhbat bugun yoki ertaga bo‘lsa, yozmasdan qo‘ng‘iroq qiling.",
+ '#req .chk span':"Bu shoshilinch yoki so‘nggi daqiqadagi so‘rov",
  'footer .wrap>span:last-child':"O‘zbek · Rus · Ingliz — Nyu-York"
 },
 ru:{
@@ -684,6 +736,14 @@ ru:{
  '#req [name=language] option:nth-child(6)':"Сараики и английский",
  '#req [name=language] option:nth-child(7)':"Хиндко и английский",
  '#req [name=language] option:nth-child(8)':"Арабский и английский",
+ '#lens1 .hint':"Потяните линию",
+ '#lens1 .to':"Английский",
+ '#lens2 .to':"Английский",
+ '.urg span':"Срочный вызов или заявка в последний момент?",
+ '.urg a':"Позвоните сейчас",
+ '.urgbox small span':"Срочно или в последний момент",
+ '.urgbox p':"Если слушание, приём или интервью сегодня или завтра — звоните, не пишите.",
+ '#req .chk span':"Это срочная заявка или заявка в последний момент",
  'footer .wrap>span:last-child':"Узбекский · Русский · Английский — Нью-Йорк"
 }};
 let LANG="en"; try{ LANG=new URLSearchParams(location.search).get("lang")||localStorage.getItem("uli-lang")||"en"; }catch(e){}
@@ -725,50 +785,53 @@ form.addEventListener("submit", e=>{
     msg.textContent = TX["e_"+missing];
     form.elements[missing].focus(); return;
   }
-  const body = "Name: "+d.name+"\nContact: "+d.contact+"\nLanguage: "+d.language+"\nProceeding: "+d.service+"\n\n"+d.details;
-  location.href = "mailto:"+COMPANY.email+"?subject="+encodeURIComponent("Interpreter request: "+d.service+" ("+d.language+")")+"&body="+encodeURIComponent(body);
+  const body = (d.urgent?"URGENT / LAST-MINUTE REQUEST\n\n":"")+"Name: "+d.name+"\nContact: "+d.contact+"\nLanguage: "+d.language+"\nProceeding: "+d.service+"\n\n"+d.details;
+  location.href = "mailto:"+COMPANY.email+"?subject="+encodeURIComponent((d.urgent?"URGENT: ":"")+"Interpreter request: "+d.service+" ("+d.language+")")+"&body="+encodeURIComponent(body);
   msg.className="note"; msg.textContent = TX.opening;
 });
 
-/* transcript sheets: each entry is one numbered line */
-const T1 = [
-  ["Q.","","Where were you on the evening"],
-  ["","","of March 3rd?"],
-  ["","THE INTERPRETER:","Uchinchi mart kuni"],
-  ["","","kechqurun qayerda edingiz?",1],
-  ["A.","","Men uyda, oilam bilan edim."],
-  ["","THE INTERPRETER:","I was at home,"],
-  ["","","with my family.",1]
+/* the line: a sentence in one language on one side, English on the other. Sample sentences. */
+const LN={en:{uz:"Uzbek",ru:"Russian",ur:"Urdu",ar:"Arabic",hi:"Hindi",pa:"Punjabi",court:"Court",hosp:"Hospital",school:"School",imm:"Immigration interview",depo:"Deposition",ime:"Medical examination"},
+ uz:{uz:"O‘zbek",ru:"Rus",ur:"Urdu",ar:"Arab",hi:"Hind",pa:"Panjob",court:"Sud",hosp:"Shifoxona",school:"Maktab",imm:"Immigratsiya suhbati",depo:"Depozitsiya",ime:"Tibbiy ko‘rik"},
+ ru:{uz:"Узбекский",ru:"Русский",ur:"Урду",ar:"Арабский",hi:"Хинди",pa:"Панджаби",court:"Суд",hosp:"Больница",school:"Школа",imm:"Иммиграционное интервью",depo:"Депозиция",ime:"Медицинская экспертиза"}}[LANG]||{};
+const LN1=[
+ {l:"uz",w:"court",g:"Oʻ",s:"Men o‘sha kuni uyda edim.",e:"I was at home that day."},
+ {l:"ru",w:"hosp",g:"Я",s:"Боль началась три дня назад.",e:"The pain started three days ago."},
+ {l:"ur",w:"school",g:"ب",c:"ur",rtl:1,s:"میری بیٹی کو مدد کی ضرورت ہے۔",e:"My daughter needs help."},
+ {l:"ar",w:"imm",g:"ع",c:"ar",rtl:1,s:"أريد أن أروي ما حدث.",e:"I want to tell what happened."},
+ {l:"hi",w:"depo",g:"अ",c:"hi",s:"मैंने यह दस्तावेज़ नहीं पढ़ा था।",e:"I had not read this document."},
+ {l:"pa",w:"ime",g:"پ",c:"ur",rtl:1,s:"مینوں سمجھ نہیں آئی۔",e:"I did not understand."}
 ];
-const T2 = [
-  ["Q.","","Did you sign this document"],
-  ["","","on your own?"],
-  ["","THE INTERPRETER:","Вы сами подписали"],
-  ["","","этот документ?",1],
-  ["A.","","Да, но мне его никто"],
-  ["","","не перевёл."],
-  ["","THE INTERPRETER:","Yes, but nobody"],
-  ["","","translated it for me.",1],
-  ["Q.","","Thank you. Nothing further."]
+const LN2=[
+ {l:"ru",w:"court",g:"Д",s:"Да, но мне его никто не перевёл.",e:"Yes, but nobody translated it for me."},
+ {l:"uz",w:"depo",g:"M",s:"Men buni aytmaganman.",e:"I did not say that."},
+ {l:"ru",w:"hosp",g:"Я",s:"Я могу говорить откровенно?",e:"Can I speak openly?"}
 ];
-function sheet(id, data, blanks){
-  const box = document.querySelector(id+" .rows"); const rows=[]; let total=0;
-  data.forEach((d,i)=>{
-    const r=document.createElement("div"); r.className="row"+((d[1]||d[3])?" int":"");
-    r.innerHTML='<i>'+(i+1)+'</i><b>'+d[0]+'</b><span>'+(d[1]?'<span class="who">'+d[1]+'</span> ':'')+'<span class="tx"></span></span>';
-    box.appendChild(r); rows.push({r,tx:r.querySelector(".tx"),k:r.querySelector("b"),t:d[2],start:total}); total+=d[2].length+6;
-  });
-  for(let i=0;i<blanks;i++){ const r=document.createElement("div"); r.className="row"; r.innerHTML='<i>'+(data.length+i+1)+'</i><b></b><span></span>'; box.appendChild(r); }
-  const show=n=>rows.forEach(o=>{
-    const m=n-o.start, on=m>0, live=on && m<o.t.length+6;
-    o.r.classList.toggle("off",!on); o.k.style.visibility=on?"":"hidden";
-    o.tx.textContent=on?o.t.slice(0,Math.max(0,m)):"";
-    let c=o.r.querySelector(".car"); if(live&&!c){ c=document.createElement("span"); c.className="car"; o.tx.after(c);} if(!live&&c) c.remove();
-  });
-  return {show,total};
+function lens(id, items){
+  const el=document.querySelector(id), q=x=>el.querySelector(x);
+  const src=q(".src p"), dst=q(".dst p"), box=q(".lens-box"), lays=el.querySelectorAll(".lay,.glyph"), ticks=q(".ticks");
+  items.forEach(()=>ticks.appendChild(document.createElement("li")));
+  let cur=-1, tl=null, drag=false, wait=null; const st={p:0};
+  const pos=p=>{ st.p=p; el.style.setProperty("--p",(p*100).toFixed(2)+"%"); };
+  const load=i=>{ if(i===cur) return; cur=i; const it=items[i];
+    src.textContent=it.s; src.lang=it.l; src.dir=it.rtl?"rtl":"ltr"; src.className=it.c||""; dst.textContent=it.e;
+    q(".lg").textContent=LN[it.l]||it.l; q(".wh").textContent=LN[it.w]||it.w; q(".glyph").textContent=it.g;
+    [...ticks.children].forEach((t,k)=>t.classList.toggle("on",k===i)); };
+  const run=i=>{ load(i); pos(0);
+    tl=gsap.timeline({onComplete:()=>run((i+1)%items.length)})
+      .fromTo(lays,{opacity:0,y:16},{opacity:1,y:0,duration:.7,ease:"power3.out"})
+      .to(st,{p:1,duration:2,ease:"power2.inOut",onUpdate:()=>pos(st.p)},"+=1")
+      .to(lays,{opacity:0,y:-12,duration:.45,ease:"power2.in"},"+=2"); };
+  const scrub=pr=>{ const n=items.length, x=Math.min(.9999,Math.max(0,pr))*n, i=Math.floor(x); load(i); pos(Math.min(1,Math.max(0,(x-i-.12)/.6))); };
+  const grab=()=>{ const at=e=>{ const r=box.getBoundingClientRect(); pos(Math.min(1,Math.max(0,(e.clientX-r.left)/r.width))); };
+    box.addEventListener("pointerdown",e=>{ drag=true; clearTimeout(wait); if(tl) tl.kill(); gsap.set(lays,{opacity:1,y:0}); try{box.setPointerCapture(e.pointerId)}catch(_){} at(e); });
+    box.addEventListener("pointermove",e=>{ if(drag) at(e); });
+    const up=()=>{ if(!drag) return; drag=false; wait=setTimeout(()=>{ tl=gsap.timeline({onComplete:()=>run((cur+1)%items.length)}).to(lays,{opacity:0,y:-12,duration:.45}); },2600); };
+    box.addEventListener("pointerup",up); box.addEventListener("pointercancel",up); };
+  load(0); pos(0);
+  return {run,scrub,grab,el};
 }
-const S1 = sheet("#sheet1",T1,3), S2 = sheet("#sheet2",T2,2);
-S1.show(S1.total+1); S2.show(S2.total+1);
+const S1 = lens("#lens1",LN1), S2 = lens("#lens2",LN2);
 
 /* ---------- motion ---------- */
 (function(){
@@ -798,10 +861,10 @@ S1.show(S1.total+1); S2.show(S2.total+1);
   /* intro, then hero */
   const st1={n:0};
   gsap.set(".hero .w>span",{yPercent:118});
-  gsap.set([".hero .eyebrow",".lead",".cta>*",".hero .cap",".scroll"],{opacity:0,y:24});
+  gsap.set([".hero .eyebrow",".lead",".cta>*",".urg",".hero .cap",".scroll"],{opacity:0,y:24});
   gsap.set(".stage",{opacity:0,y:90});
   gsap.set(".top",{yPercent:-100});
-  S1.show(0); intro.style.animation="none";
+  intro.style.animation="none";
   const tl = gsap.timeline();
   tl.from(".seal",{scale:.6,opacity:0,rotation:-90,transformOrigin:"50% 50%",duration:1.1,ease:"power3.out"},.05)
     .to(".seal .sp",{rotation:120,svgOrigin:"66 66",duration:2.2,ease:"power2.inOut"},0)
@@ -813,14 +876,14 @@ S1.show(S1.total+1); S2.show(S2.total+1);
     .to(".hero .eyebrow",{opacity:1,y:0,duration:.7,ease:"power3.out"},2.45)
     .to(".hero .w>span",{yPercent:0,duration:1.15,stagger:.075,ease:"power4.out"},2.5)
     .to(".stage",{opacity:1,y:0,duration:1.4,ease:"power3.out"},2.7)
-    .to([".lead",".cta>*",".hero .cap",".scroll"],{opacity:1,y:0,duration:.8,stagger:.1,ease:"power3.out"},3.1)
-    .add(()=>{ gsap.to(st1,{n:S1.total+1,duration:S1.total*.034,ease:"none",repeat:-1,repeatDelay:3.2,onUpdate:()=>S1.show(Math.floor(st1.n))}); },3.3);
+    .to([".lead",".cta>*",".urg",".hero .cap",".scroll"],{opacity:1,y:0,duration:.8,stagger:.1,ease:"power3.out"},3.1)
+    .add(()=>{ S1.run(0); S1.grab(); },3.2);
 
   /* hero sheet follows the pointer, and lays flat as you scroll away */
-  const sh=$("#sheet1");
+  const sh=$("#lens1");
   if(matchMedia("(min-width:901px)").matches){
     const ry=gsap.quickTo(sh,"rotationY",{duration:1,ease:"power3"}), rx=gsap.quickTo(sh,"rotationX",{duration:1,ease:"power3"});
-    addEventListener("pointermove",e=>{ ry(-13+(e.clientX/innerWidth-.5)*14); rx(5-(e.clientY/innerHeight-.5)*10); });
+    addEventListener("pointermove",e=>{ ry((e.clientX/innerWidth-.5)*9); rx(-(e.clientY/innerHeight-.5)*7); });
     gsap.to(".stage",{yPercent:-16,scale:.94,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
   }
   gsap.to(".hero-copy",{yPercent:-10,opacity:.15,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
@@ -844,15 +907,14 @@ S1.show(S1.total+1); S2.show(S2.total+1);
 
   /* on the record: the page holds while the transcript is typed by the scroll */
   const duties=$$(".duties li"); const mark=p=>duties.forEach((d,i)=>d.classList.toggle("on",p>=[.04,.38,.72][i]));
-  S2.show(0); mark(0);
+  mark(0);
   mm.add("(min-width:901px) and (min-height:680px)",()=>{
-    gsap.from("#sheet2",{y:120,rotate:3,opacity:0,duration:1.2,ease:"power3.out",scrollTrigger:{trigger:"#record",start:"top 60%"}});
+    gsap.from("#lens2",{y:120,opacity:0,duration:1.2,ease:"power3.out",scrollTrigger:{trigger:"#record",start:"top 60%"}});
     ScrollTrigger.create({trigger:"#record",start:"top top",end:"+=2400",pin:true,scrub:true,anticipatePin:1,
-      onUpdate:s=>{ S2.show(Math.floor(Math.min(1,s.progress/.92)*(S2.total+1))); mark(s.progress); }});
+      onUpdate:s=>{ S2.scrub(s.progress); mark(s.progress); }});
   });
   mm.add("(max-width:900px), (max-height:679px)",()=>{
-    const o={p:0};
-    gsap.to(o,{p:1,duration:S2.total*.04,ease:"none",scrollTrigger:{trigger:"#sheet2",start:"top 78%"},onUpdate:()=>S2.show(Math.floor(o.p*(S2.total+1)))});
+    ScrollTrigger.create({trigger:"#lens2",start:"top 80%",once:true,onEnter:()=>{ S2.run(0); S2.grab(); }});
     duties.forEach((d,i)=>ScrollTrigger.create({trigger:d,start:"top 82%",onEnter:()=>d.classList.add("on")}));
   });
 
