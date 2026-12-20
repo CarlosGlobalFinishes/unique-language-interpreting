@@ -135,6 +135,34 @@ h1 em,h2 em{font-style:italic;color:var(--brass2);font-weight:400}
 .urgbox p{margin:0;font-size:16px;color:#4A505C}
 #req label.chk{display:flex;align-items:center;gap:12px;cursor:pointer}
 #req label.chk input{width:20px;height:20px;flex:none;margin:0;padding:0;accent-color:var(--ox)}
+.hero .wrap{grid-template-columns:1fr!important;gap:54px!important}
+.felt{position:relative}
+.felt-who{display:flex;align-items:center;gap:12px;margin:0 0 22px;font-family:var(--mono);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}
+.felt-line{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(38px,6.7vw,106px);line-height:1.02;letter-spacing:-.015em;min-height:2.04em}
+.fwd{display:inline-block;white-space:nowrap}
+.fc{display:inline-block;filter:blur(.085em);opacity:.5;color:#8793AD;transition:filter .55s,opacity .55s,color .55s}
+.fc.ok{filter:none;opacity:1;color:#fff}
+.felt-wave{display:block;width:100%;height:64px;margin:16px 0 8px}
+.felt-st{display:flex;align-items:center;flex-wrap:wrap;gap:12px 16px;margin:0;font-size:17px;color:#B9C0CE}
+.felt-st b{font-family:var(--mono);font-weight:400;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:#E0574F;transition:color .5s}
+.felt.clear .felt-st b{color:var(--brass2)}
+.felt.clear .felt-st .dot{background:var(--brass2);animation:none;box-shadow:none}
+.hero-copy{display:grid;grid-template-columns:1.05fr .95fr;column-gap:70px;align-items:start;border-top:1px solid var(--rule);padding-top:40px}
+.hero-copy>.eyebrow{grid-column:1;grid-row:1}
+.hero-copy>h1{grid-column:1;grid-row:2/span 3;font-size:clamp(36px,4.1vw,64px);line-height:1}
+.hero-copy>.lead{grid-column:2;grid-row:1/span 2;margin:0 0 28px}
+.hero-copy>.cta{grid-column:2;grid-row:3}
+.hero-copy>.urg{grid-column:2;grid-row:4;margin-top:24px}
+.hero{padding-top:128px!important}
+.ow{border:1px solid var(--rule);background:rgba(8,14,28,.5);padding:clamp(26px,3.4vw,52px)}
+.ow-l{display:flex;align-items:center;gap:12px;margin:0 0 12px;font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.ow-src{margin:0 0 44px;font-family:var(--serif);font-style:italic;font-size:clamp(27px,3vw,44px);line-height:1.1;color:var(--brass2)}
+.ow-tag{color:#E0574F;transition:color .4s}
+.ow.fix .ow-tag{color:var(--brass2)}
+.ow.fix .dot{background:var(--brass2);animation:none;box-shadow:none}
+.ow-en{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(44px,6vw,92px);line-height:1;letter-spacing:-.015em;white-space:nowrap}
+.ow-miss{display:inline-block;overflow:hidden;width:0;vertical-align:bottom;white-space:pre;font-style:italic;color:var(--brass2)}
+.ow-foot{margin:34px 0 0;font-size:18px;color:#B9C0CE}
 .cap{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-top:26px;text-align:right}
 .scroll{position:absolute;left:36px;bottom:30px;font-family:var(--mono);font-size:11px;letter-spacing:.24em;color:var(--mute);display:flex;align-items:center;gap:14px}
 .scroll i{display:block;width:70px;height:1px;background:var(--rule);position:relative;overflow:hidden}
@@ -282,6 +310,16 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
   .brand{font-size:18px} .brand svg{width:34px}
   .hero{padding:112px 0 70px;min-height:0}
   .hero .wrap,.record .wrap,.ask .wrap{grid-template-columns:1fr;gap:44px}
+  .hero .wrap{gap:40px!important}
+  .hero{padding-top:104px!important}
+  .felt-line{min-height:3.1em}
+  .felt-who{font-size:10.5px;letter-spacing:.14em}
+  .felt-st{font-size:15.5px}
+  .hero-copy{display:flex;flex-direction:column;padding-top:30px}
+  .hero-copy>.cta{order:3;margin-top:26px}
+  .hero-copy>.urg{order:4;margin-top:22px}
+  .hero-copy>.lead{order:5;margin:30px 0 0}
+  .ow-en{font-size:clamp(38px,11vw,60px)}
   .lens-box{height:300px}
   .lens-hd,.lens-ft{font-size:10px;letter-spacing:.14em}
   .lbar b{width:38px;height:38px;margin:-19px 0 0 -19px;font-size:21px}
@@ -363,6 +401,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
 <main id="top">
   <div class="hero">
     <div class="wrap">
+      <div class="felt" aria-hidden="true"><div class="felt-in">
+        <p class="felt-who"><span class="fw"></span></p>
+        <p class="felt-line"></p>
+        <canvas class="felt-wave"></canvas>
+        <p class="felt-st"><i class="dot"></i><b class="fs"></b><span class="fn"></span></p>
+      </div></div>
       <div class="hero-copy">
         <p class="eyebrow">Legal and medical interpreting · New York</p>
         <h1 data-split>Every word, exactly as it was <em>spoken.</em></h1>
@@ -373,10 +417,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
         </div>
         <p class="urg"><i class="dot"></i><span>Emergency or last-minute request?</span> <a href="tel:+17185703424">Call now</a></p>
       </div>
-      <div class="stage" aria-hidden="true">
-        <div class="lens" id="lens1"><div class="lens-hd"><span class="lg"></span><i></i><span class="to">English</span></div><div class="lens-box"><div class="glyph"></div><div class="lay src"><p></p></div><div class="lay dst"><p lang="en"></p></div><div class="lbar"><b>U</b></div></div><div class="lens-ft"><span class="wh"></span><em class="hint">Drag the line</em><ol class="ticks"></ol></div></div>
-        <div class="cap">Sample sentences, for illustration</div>
-      </div>
+
     </div>
     <div class="scroll" aria-hidden="true"><i></i>SCROLL</div>
   </div>
@@ -440,8 +481,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
         </ul>
       </div>
       <div aria-hidden="true">
-        <div class="lens" id="lens2"><div class="lens-hd"><span class="lg"></span><i></i><span class="to">English</span></div><div class="lens-box"><div class="glyph"></div><div class="lay src"><p></p></div><div class="lay dst"><p lang="en"></p></div><div class="lbar"><b>U</b></div></div><div class="lens-ft"><span class="wh"></span><em class="hint">Drag the line</em><ol class="ticks"></ol></div></div>
-        <div class="cap">Sample sentences, for illustration</div>
+        <div class="ow" id="ow"><p class="ow-l"><span class="ow-a">What was said</span></p><p class="ow-src" lang="ru">Меня там не было.</p><p class="ow-l"><i class="dot"></i><span class="ow-tag">A careless interpretation</span></p><p class="ow-en" lang="en">I was <span class="ow-miss">not </span>there.</p><p class="ow-foot">One word missing. A different case.</p></div>
+        <div class="cap">Sample sentence, for illustration</div>
       </div>
     </div>
   </section>
@@ -573,7 +614,7 @@ uz:{
  '.hero .eyebrow':"Huquqiy va tibbiy tarjima · Nyu-York",
  'h1':"Har bir so‘z — aynan <em>aytilganidek.</em>",
  '.lead':"Nodira Matyakubova shtat va federal sudlarda, federal idoralarda hamda shifoxonalarda rus va o‘zbek tillaridan tarjima qiladi — o‘z ona tilida bo‘lmagan tilda tushunilishi kerak bo‘lgan insonlar uchun.",
- '.hero .btn.solid':"Tarjimon chaqirish"+AR, '.stage .cap':"Namuna, ko‘rgazma uchun", '.scroll':"<i></i>PASTGA",
+ '.hero .btn.solid':"Tarjimon chaqirish"+AR, '.scroll':"<i></i>PASTGA",
  '#record .eyebrow':"Bayonnomada", '#record h2':"Bitta noto‘g‘ri so‘z <em>ishni</em> o‘zgartirishi mumkin.",
  '.duties li:nth-child(1) b':"Aniq", '.duties li:nth-child(1) span':"Aytilgan hamma narsa tarjima qilinadi. Hech narsa tushirib qoldirilmaydi, yumshatilmaydi yoki qo‘shilmaydi.",
  '.duties li:nth-child(2) b':"Xolis", '.duties li:nth-child(2) span':"Tarjimon hech kimning tarafini olmaydi. U — gapirayotgan insonning ovozi.",
@@ -646,14 +687,13 @@ uz:{
  '#req [name=language] option:nth-child(6)':"Saroyki va ingliz",
  '#req [name=language] option:nth-child(7)':"Hindko va ingliz",
  '#req [name=language] option:nth-child(8)':"Arab va ingliz",
- '#lens1 .hint':"Chiziqni suring",
- '#lens1 .to':"Ingliz",
- '#lens2 .to':"Ingliz",
  '.urg span':"Shoshilinch yoki so‘nggi daqiqadagi so‘rovmi?",
  '.urg a':"Hozir qo‘ng‘iroq qiling",
  '.urgbox small span':"Shoshilinch yoki so‘nggi daqiqada",
  '.urgbox p':"Majlis, qabul yoki suhbat bugun yoki ertaga bo‘lsa, yozmasdan qo‘ng‘iroq qiling.",
  '#req .chk span':"Bu shoshilinch yoki so‘nggi daqiqadagi so‘rov",
+ '.ow-a':"Aytilgan gap",
+ '.ow-foot':"Bitta so‘z tushib qoldi. Ish butunlay boshqacha.",
  'footer .wrap>span:last-child':"O‘zbek · Rus · Ingliz — Nyu-York"
 },
 ru:{
@@ -663,7 +703,7 @@ ru:{
  '.hero .eyebrow':"Юридический и медицинский перевод · Нью-Йорк",
  'h1':"Каждое слово — в точности как <em>сказано.</em>",
  '.lead':"Нодира Матякубова переводит с русского и узбекского в судах штата и федеральных судах, федеральных ведомствах и больницах — для людей, которым нужно быть понятыми на чужом языке.",
- '.hero .btn.solid':"Вызвать переводчика"+AR, '.stage .cap':"Пример для иллюстрации", '.scroll':"<i></i>ВНИЗ",
+ '.hero .btn.solid':"Вызвать переводчика"+AR, '.scroll':"<i></i>ВНИЗ",
  '#record .eyebrow':"В протоколе", '#record h2':"Одно неверное слово может изменить <em>дело.</em>",
  '.duties li:nth-child(1) b':"Точно", '.duties li:nth-child(1) span':"Переводится всё, что сказано. Ничего не пропускается, не смягчается и не добавляется.",
  '.duties li:nth-child(2) b':"Беспристрастно", '.duties li:nth-child(2) span':"Переводчик не занимает ничью сторону. Она — голос того, кто говорит.",
@@ -736,14 +776,13 @@ ru:{
  '#req [name=language] option:nth-child(6)':"Сараики и английский",
  '#req [name=language] option:nth-child(7)':"Хиндко и английский",
  '#req [name=language] option:nth-child(8)':"Арабский и английский",
- '#lens1 .hint':"Потяните линию",
- '#lens1 .to':"Английский",
- '#lens2 .to':"Английский",
  '.urg span':"Срочный вызов или заявка в последний момент?",
  '.urg a':"Позвоните сейчас",
  '.urgbox small span':"Срочно или в последний момент",
  '.urgbox p':"Если слушание, приём или интервью сегодня или завтра — звоните, не пишите.",
  '#req .chk span':"Это срочная заявка или заявка в последний момент",
+ '.ow-a':"Что было сказано",
+ '.ow-foot':"Одно пропущенное слово. Совсем другое дело.",
  'footer .wrap>span:last-child':"Узбекский · Русский · Английский — Нью-Йорк"
 }};
 let LANG="en"; try{ LANG=new URLSearchParams(location.search).get("lang")||localStorage.getItem("uli-lang")||"en"; }catch(e){}
@@ -790,48 +829,48 @@ form.addEventListener("submit", e=>{
   msg.className="note"; msg.textContent = TX.opening;
 });
 
-/* the line: a sentence in one language on one side, English on the other. Sample sentences. */
-const LN={en:{uz:"Uzbek",ru:"Russian",ur:"Urdu",ar:"Arabic",hi:"Hindi",pa:"Punjabi",court:"Court",hosp:"Hospital",school:"School",imm:"Immigration interview",depo:"Deposition",ime:"Medical examination"},
- uz:{uz:"O‘zbek",ru:"Rus",ur:"Urdu",ar:"Arab",hi:"Hind",pa:"Panjob",court:"Sud",hosp:"Shifoxona",school:"Maktab",imm:"Immigratsiya suhbati",depo:"Depozitsiya",ime:"Tibbiy ko‘rik"},
- ru:{uz:"Узбекский",ru:"Русский",ur:"Урду",ar:"Арабский",hi:"Хинди",pa:"Панджаби",court:"Суд",hosp:"Больница",school:"Школа",imm:"Иммиграционное интервью",depo:"Депозиция",ime:"Медицинская экспертиза"}}[LANG]||{};
-const LN1=[
- {l:"uz",w:"court",g:"Oʻ",s:"Men o‘sha kuni uyda edim.",e:"I was at home that day."},
- {l:"ru",w:"hosp",g:"Я",s:"Боль началась три дня назад.",e:"The pain started three days ago."},
- {l:"ur",w:"school",g:"ب",c:"ur",rtl:1,s:"میری بیٹی کو مدد کی ضرورت ہے۔",e:"My daughter needs help."},
- {l:"ar",w:"imm",g:"ع",c:"ar",rtl:1,s:"أريد أن أروي ما حدث.",e:"I want to tell what happened."},
- {l:"hi",w:"depo",g:"अ",c:"hi",s:"मैंने यह दस्तावेज़ नहीं पढ़ा था।",e:"I had not read this document."},
- {l:"pa",w:"ime",g:"پ",c:"ur",rtl:1,s:"مینوں سمجھ نہیں آئی۔",e:"I did not understand."}
-];
-const LN2=[
- {l:"ru",w:"court",g:"Д",s:"Да, но мне его никто не перевёл.",e:"Yes, but nobody translated it for me."},
- {l:"uz",w:"depo",g:"M",s:"Men buni aytmaganman.",e:"I did not say that."},
- {l:"ru",w:"hosp",g:"Я",s:"Я могу говорить откровенно?",e:"Can I speak openly?"}
-];
-function lens(id, items){
-  const el=document.querySelector(id), q=x=>el.querySelector(x);
-  const src=q(".src p"), dst=q(".dst p"), box=q(".lens-box"), lays=el.querySelectorAll(".lay,.glyph"), ticks=q(".ticks");
-  items.forEach(()=>ticks.appendChild(document.createElement("li")));
-  let cur=-1, tl=null, drag=false, wait=null; const st={p:0};
-  const pos=p=>{ st.p=p; el.style.setProperty("--p",(p*100).toFixed(2)+"%"); };
-  const load=i=>{ if(i===cur) return; cur=i; const it=items[i];
-    src.textContent=it.s; src.lang=it.l; src.dir=it.rtl?"rtl":"ltr"; src.className=it.c||""; dst.textContent=it.e;
-    q(".lg").textContent=LN[it.l]||it.l; q(".wh").textContent=LN[it.w]||it.w; q(".glyph").textContent=it.g;
-    [...ticks.children].forEach((t,k)=>t.classList.toggle("on",k===i)); };
-  const run=i=>{ load(i); pos(0);
-    tl=gsap.timeline({onComplete:()=>run((i+1)%items.length)})
-      .fromTo(lays,{opacity:0,y:16},{opacity:1,y:0,duration:.7,ease:"power3.out"})
-      .to(st,{p:1,duration:2,ease:"power2.inOut",onUpdate:()=>pos(st.p)},"+=1")
-      .to(lays,{opacity:0,y:-12,duration:.45,ease:"power2.in"},"+=2"); };
-  const scrub=pr=>{ const n=items.length, x=Math.min(.9999,Math.max(0,pr))*n, i=Math.floor(x); load(i); pos(Math.min(1,Math.max(0,(x-i-.12)/.6))); };
-  const grab=()=>{ const at=e=>{ const r=box.getBoundingClientRect(); pos(Math.min(1,Math.max(0,(e.clientX-r.left)/r.width))); };
-    box.addEventListener("pointerdown",e=>{ drag=true; clearTimeout(wait); if(tl) tl.kill(); gsap.set(lays,{opacity:1,y:0}); try{box.setPointerCapture(e.pointerId)}catch(_){} at(e); });
-    box.addEventListener("pointermove",e=>{ if(drag) at(e); });
-    const up=()=>{ if(!drag) return; drag=false; wait=setTimeout(()=>{ tl=gsap.timeline({onComplete:()=>run((cur+1)%items.length)}).to(lays,{opacity:0,y:-12,duration:.45}); },2600); };
-    box.addEventListener("pointerup",up); box.addEventListener("pointercancel",up); };
-  load(0); pos(0);
-  return {run,scrub,grab,el};
-}
-const S1 = lens("#lens1",LN1), S2 = lens("#lens2",LN2);
+/* hero: the visitor sits in the client's seat. Someone speaks; the words cannot be followed; then they come clear. */
+const F={en:{a:"Without an interpreter",b:"With an interpreter",n1:"This is how it feels when the language is not yours.",n2:"Now every word reaches you.",t1:"A careless interpretation",t2:"An exact interpretation",
+  sc:[["Courtroom","The judge is speaking to you","Do you understand the charges against you?"],["Hospital","The doctor is speaking to you","We need your consent before the surgery."],["Asylum office","The officer is speaking to you","Tell me why you cannot go back."],["School","The teacher is speaking to you","Your daughter needs extra help in class."]]},
+ uz:{a:"Tarjimonsiz",b:"Tarjimon bilan",n1:"Til sizniki bo‘lmasa, hammasi shunday tuyuladi.",n2:"Endi har bir so‘z sizga yetib boradi.",t1:"Beparvo tarjima",t2:"Aniq tarjima",
+  sc:[["Sud zali","Sudya sizga gapirmoqda","Sizga qo‘yilgan ayblovlarni tushunyapsizmi?"],["Shifoxona","Shifokor sizga gapirmoqda","Operatsiyadan oldin sizning roziligingiz kerak."],["Boshpana idorasi","Xodim sizga gapirmoqda","Nega ortga qayta olmasligingizni ayting."],["Maktab","O‘qituvchi sizga gapirmoqda","Qizingizga darsda qo‘shimcha yordam kerak."]]},
+ ru:{a:"Без переводчика",b:"С переводчиком",n1:"Так всё ощущается, когда язык — не ваш.",n2:"Теперь до вас доходит каждое слово.",t1:"Небрежный перевод",t2:"Точный перевод",
+  sc:[["Зал суда","Судья обращается к вам","Вы понимаете предъявленные вам обвинения?"],["Больница","Врач обращается к вам","Перед операцией нам нужно ваше согласие."],["Офис по вопросам убежища","Офицер обращается к вам","Расскажите, почему вы не можете вернуться."],["Школа","Учитель обращается к вам","Вашей дочери нужна дополнительная помощь на уроках."]]}}[LANG]||null;
+const FELT=(()=>{ const T=F||{}; const box=document.querySelector(".felt"), inn=box.querySelector(".felt-in"), line=box.querySelector(".felt-line"), cv=box.querySelector(".felt-wave"), cx=cv.getContext("2d");
+  let words=[], chars=[], lock=0, timer=null; const W={calm:0};
+  const build=t=>{ line.textContent=""; words=t.split(" ").map(w=>{ const ws=document.createElement("span"); ws.className="fwd";
+      const cs=[...w].map(c=>{ const e=document.createElement("span"); e.className="fc"; e.textContent=c; ws.appendChild(e); return {e,c}; });
+      line.appendChild(ws); line.appendChild(document.createTextNode(" ")); return cs; }); chars=words.flat(); };
+  const tick=()=>{ let k=0; words.forEach(w=>{ const free=w.filter((_,i)=>k+i>=lock), pool=free.map(o=>o.c);
+      for(let i=pool.length-1;i>0;i--){ const j=Math.random()*(i+1)|0; [pool[i],pool[j]]=[pool[j],pool[i]]; }
+      free.forEach((o,i)=>o.e.textContent=pool[i]); k+=w.length; }); };
+  const setLock=n=>{ lock=n; chars.forEach((o,i)=>{ const ok=i<n; o.e.classList.toggle("ok",ok); if(ok) o.e.textContent=o.c; }); };
+  const state=clear=>{ box.classList.toggle("clear",clear); box.querySelector(".fs").textContent=clear?T.b:T.a; box.querySelector(".fn").textContent=clear?T.n2:T.n1; };
+  const run=i=>{ const sc=T.sc[i]; box.querySelector(".fw").textContent=sc[0]+" · "+sc[1]; build(sc[2]); setLock(0); state(false); W.calm=0;
+    clearInterval(timer); timer=setInterval(tick,95); tick(); const o={n:0};
+    gsap.timeline({onComplete:()=>run((i+1)%T.sc.length)})
+      .fromTo(inn,{opacity:0,y:14},{opacity:1,y:0,duration:.7,ease:"power3.out"})
+      .add(()=>state(true),"+=3.1")
+      .to(o,{n:chars.length,duration:1.5,ease:"power1.inOut",onUpdate:()=>setLock(Math.round(o.n))},"<")
+      .to(W,{calm:1,duration:1.6,ease:"power2.out"},"<")
+      .add(()=>clearInterval(timer))
+      .to(inn,{opacity:0,y:-10,duration:.5,ease:"power2.in"},"+=3.4"); };
+  /* the voice: jagged while it cannot be followed, one even wave once it can */
+  const ph=Array.from({length:7},()=>[Math.random()*6.28,.6+Math.random()*2.4,.025+Math.random()*.11]);
+  let cw=0,ch=0; const size=()=>{ const d=Math.min(2,devicePixelRatio||1); cw=cv.clientWidth; ch=cv.clientHeight; cv.width=cw*d; cv.height=ch*d; cx.setTransform(d,0,0,d,0,0); };
+  size(); addEventListener("resize",size);
+  gsap.ticker.add(t=>{ if(scrollY>innerHeight*1.1||!cw) return; const c=W.calm, m=ch/2; cx.clearRect(0,0,cw,ch);
+    cx.lineWidth=1.6; cx.strokeStyle="rgb("+Math.round(224+(230-224)*c)+","+Math.round(87+(211-87)*c)+","+Math.round(79+(163-79)*c)+")"; cx.beginPath();
+    for(let x=0;x<=cw;x+=3){ let n=0; for(const p of ph) n+=Math.sin(x*p[2]+t*p[1]*4+p[0]); n=n/ph.length*2.2+(Math.random()-.5)*.5;
+      const y=m+(1-c)*n*ch*.36+c*Math.sin(x*.018-t*2.2)*ch*.26; x?cx.lineTo(x,y):cx.moveTo(x,y); } cx.stroke(); });
+  if(T.sc){ build(T.sc[0][2]); state(false); }
+  return {run:()=>T.sc&&run(0)};
+})();
+/* one word: the sentence without it, then with it */
+const OW=(()=>{ const el=document.querySelector("#ow"), miss=el.querySelector(".ow-miss"), tag=el.querySelector(".ow-tag"); const T=F||{};
+  const set=p=>{ const fix=p>=.42; el.classList.toggle("fix",fix); tag.textContent=fix?T.t2:T.t1; miss.style.width=(Math.min(1,Math.max(0,(p-.42)/.2))*miss.scrollWidth)+"px"; };
+  set(0); return {set};
+})();
 
 /* ---------- motion ---------- */
 (function(){
@@ -861,8 +900,8 @@ const S1 = lens("#lens1",LN1), S2 = lens("#lens2",LN2);
   /* intro, then hero */
   const st1={n:0};
   gsap.set(".hero .w>span",{yPercent:118});
-  gsap.set([".hero .eyebrow",".lead",".cta>*",".urg",".hero .cap",".scroll"],{opacity:0,y:24});
-  gsap.set(".stage",{opacity:0,y:90});
+  gsap.set([".hero .eyebrow",".lead",".cta>*",".urg",".scroll"],{opacity:0,y:24});
+  gsap.set(".felt",{opacity:0,y:60});
   gsap.set(".top",{yPercent:-100});
   intro.style.animation="none";
   const tl = gsap.timeline();
@@ -875,17 +914,11 @@ const S1 = lens("#lens1",LN1), S2 = lens("#lens2",LN2);
     .to(".top",{yPercent:0,duration:.9,ease:"power3.out"},2.5)
     .to(".hero .eyebrow",{opacity:1,y:0,duration:.7,ease:"power3.out"},2.45)
     .to(".hero .w>span",{yPercent:0,duration:1.15,stagger:.075,ease:"power4.out"},2.5)
-    .to(".stage",{opacity:1,y:0,duration:1.4,ease:"power3.out"},2.7)
-    .to([".lead",".cta>*",".urg",".hero .cap",".scroll"],{opacity:1,y:0,duration:.8,stagger:.1,ease:"power3.out"},3.1)
-    .add(()=>{ S1.run(0); S1.grab(); },3.2);
+    .to(".felt",{opacity:1,y:0,duration:1.2,ease:"power3.out"},2.45)
+    .to([".lead",".cta>*",".urg",".scroll"],{opacity:1,y:0,duration:.8,stagger:.1,ease:"power3.out"},3.1)
+    .add(()=>FELT.run(),2.5);
 
   /* hero sheet follows the pointer, and lays flat as you scroll away */
-  const sh=$("#lens1");
-  if(matchMedia("(min-width:901px)").matches){
-    const ry=gsap.quickTo(sh,"rotationY",{duration:1,ease:"power3"}), rx=gsap.quickTo(sh,"rotationX",{duration:1,ease:"power3"});
-    addEventListener("pointermove",e=>{ ry((e.clientX/innerWidth-.5)*9); rx(-(e.clientY/innerHeight-.5)*7); });
-    gsap.to(".stage",{yPercent:-16,scale:.94,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
-  }
   gsap.to(".hero-copy",{yPercent:-10,opacity:.15,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}});
 
   gsap.to(".prog",{scaleX:1,ease:"none",scrollTrigger:{start:0,end:"max",scrub:.3}});
@@ -909,12 +942,12 @@ const S1 = lens("#lens1",LN1), S2 = lens("#lens2",LN2);
   const duties=$$(".duties li"); const mark=p=>duties.forEach((d,i)=>d.classList.toggle("on",p>=[.04,.38,.72][i]));
   mark(0);
   mm.add("(min-width:901px) and (min-height:680px)",()=>{
-    gsap.from("#lens2",{y:120,opacity:0,duration:1.2,ease:"power3.out",scrollTrigger:{trigger:"#record",start:"top 60%"}});
+    gsap.from("#ow",{y:120,opacity:0,duration:1.2,ease:"power3.out",scrollTrigger:{trigger:"#record",start:"top 60%"}});
     ScrollTrigger.create({trigger:"#record",start:"top top",end:"+=2400",pin:true,scrub:true,anticipatePin:1,
-      onUpdate:s=>{ S2.scrub(s.progress); mark(s.progress); }});
+      onUpdate:s=>{ OW.set(s.progress); mark(s.progress); }});
   });
   mm.add("(max-width:900px), (max-height:679px)",()=>{
-    ScrollTrigger.create({trigger:"#lens2",start:"top 80%",once:true,onEnter:()=>{ S2.run(0); S2.grab(); }});
+    const o={p:0}; gsap.to(o,{p:1,duration:3.4,ease:"none",scrollTrigger:{trigger:"#ow",start:"top 70%"},onUpdate:()=>OW.set(o.p)});
     duties.forEach((d,i)=>ScrollTrigger.create({trigger:d,start:"top 82%",onEnter:()=>d.classList.add("on")}));
   });
 
