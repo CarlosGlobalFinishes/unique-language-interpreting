@@ -321,7 +321,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
   .cb-req{background:var(--brass);color:var(--ink)}
   footer{padding-bottom:86px}
   @media (max-width:360px){.callbar a{font-size:13.5px;gap:7px}}
-  .hl-top{gap:4px 16px}
+  .hl{display:flex;flex-direction:column}
+  .hl-top{display:contents}
+  .hl small{order:1}.hl-big{order:2}.hl-say{order:3}.hl-go{order:4}.hl-list{order:5}
   .hl-big{flex:0 0 100%;min-width:0;height:96px}
   .hl-go{width:100%;margin-bottom:16px;text-align:center}
   .hl-list{gap:4px 16px}
