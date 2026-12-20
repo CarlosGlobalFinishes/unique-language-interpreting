@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unique Language Interpreting LLC | Uzbek, Russian, Tajik, Spanish, French, Punjabi, Urdu, Hindi and Arabic interpreters, New York</title>
-<meta name="description" content="Unique Language Interpreting LLC: Uzbek, Russian, Tajik, Spanish, French, Punjabi, Urdu, Hindi, Saraiki, Hindko and Arabic interpreters for courts, hospitals, schools and public offices in New York.">
+<meta name="description" content="Unique Language Interpreting LLC: Uzbek, Russian, Tajik, Spanish, French, Punjabi, Urdu, Hindi, Saraiki, Hindko and Arabic interpreters, in person, virtual or over the phone, for courts, hospitals, schools and public offices in New York.">
 <meta name="keywords" content="Uzbek interpreter New York, Russian interpreter New York, Punjabi interpreter New York, Urdu interpreter, Hindi interpreter, Saraiki interpreter, Hindko interpreter, Arabic interpreter, Tajik interpreter New York, Spanish interpreter New York, French interpreter New York, court interpreter, medical interpreter, legal interpreter NYC, emergency interpreter New York, last-minute interpreter, same-day interpreter, immigration translation services, birth certificate translation, marriage certificate translation, virtual deposition interpreter, IME interpreter, independent medical examination interpreter, children’s center interpreter, Uzbek to English translation, Russian to English translation">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -115,7 +115,11 @@ h1 em,h2 em{font-style:italic;color:var(--brass2);font-weight:400}
 .hero-copy>h1{grid-column:1;grid-row:2/span 3;font-size:clamp(36px,4.1vw,64px);line-height:1}
 .hero-copy>.lead{grid-column:2;grid-row:1/span 2;margin:0 0 28px}
 .hero-copy>.cta{grid-column:2;grid-row:3}
-.hero-copy>.urg{grid-column:2;grid-row:4;margin-top:24px}
+.hero-copy>.urg{grid-column:2;grid-row:5;margin-top:24px}
+.hero-copy>.ways{grid-column:2;grid-row:4}
+.ways{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0}
+.ways span{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border:1px solid var(--rule);font-size:15.5px;color:var(--text);white-space:nowrap}
+.ways span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brass)}
 .hero{padding-top:112px!important}
 .hero-copy{padding-top:32px!important}
 .nav a{white-space:nowrap}
@@ -306,6 +310,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
   .hero-copy{display:flex;flex-direction:column;padding-top:30px}
   .hero-copy>.cta{order:3;margin-top:20px}
   .hero-copy>.urg{order:4;margin-top:16px}
+  .hero-copy>.ways{order:3;margin-top:20px;gap:8px}
+  .ways span{padding:9px 12px;font-size:14.5px;gap:8px}
   .hl{order:5;margin-top:24px;padding-top:18px}
   .hero{padding-top:84px!important;padding-bottom:54px}
   .hero .wrap{gap:22px!important}
@@ -427,6 +433,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
           <a class="btn solid mag" href="#request">Request an interpreter <span class="ar"></span></a>
           <a class="tel" data-tel href="tel:+17185703424">(718) 570-3424</a>
         </div>
+        <p class="ways"><span>In person</span><span>Virtual</span><span>Over the phone</span></p>
         <p class="urg"><i class="dot"></i><span>Emergency or last-minute request?</span> <a href="tel:+17185703424">Call now</a></p>
       </div>
 
@@ -573,6 +580,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
           <select name="service"><option>Court hearing or trial</option><option>Federal proceeding</option><option>Asylum or immigration interview</option><option>Medical appointment</option><option>Immigration document translation (birth or marriage certificate)</option><option>Other document translation</option><option>Audio or recording translation</option><option>Virtual deposition</option><option>Independent medical examination (IME)</option><option>Children’s center</option><option>Other</option></select>
         </label>
         <label class="full">Date, time and place<textarea name="details"></textarea></label>
+        <label class="full">How<select name="mode"><option>In person</option><option>Virtual (video)</option><option>Over the phone</option></select></label>
         <label class="chk full"><input type="checkbox" name="urgent"><span>This is an emergency or last-minute request</span></label>
         <button class="btn mag" type="submit">Send request <span class="ar"></span></button>
         <p class="note" id="msg" role="status">Every request gets an answer.</p>
@@ -726,6 +734,13 @@ uz:{
  '#req [name=language] option:nth-child(11)':"Tojik va ingliz",
  '.cb-call span':"Qo‘ng‘iroq qilish",
  '.cb-req':"Tarjimon chaqirish",
+ '.ways span:nth-child(1)':"Shaxsan",
+ '.ways span:nth-child(2)':"Onlayn",
+ '.ways span:nth-child(3)':"Telefon orqali",
+ '@#req label:nth-of-type(6)':"Qanday",
+ '#req [name=mode] option:nth-child(1)':"Shaxsan",
+ '#req [name=mode] option:nth-child(2)':"Onlayn (video)",
+ '#req [name=mode] option:nth-child(3)':"Telefon orqali",
  'footer .wrap>span:last-child':"O‘zbek · Rus · Ingliz — Nyu-York"
 },
 ru:{
@@ -835,6 +850,13 @@ ru:{
  '#req [name=language] option:nth-child(11)':"Таджикский и английский",
  '.cb-call span':"Позвонить",
  '.cb-req':"Вызвать переводчика",
+ '.ways span:nth-child(1)':"Лично",
+ '.ways span:nth-child(2)':"Онлайн",
+ '.ways span:nth-child(3)':"По телефону",
+ '@#req label:nth-of-type(6)':"Формат",
+ '#req [name=mode] option:nth-child(1)':"Лично",
+ '#req [name=mode] option:nth-child(2)':"Онлайн (видео)",
+ '#req [name=mode] option:nth-child(3)':"По телефону",
  'footer .wrap>span:last-child':"Узбекский · Русский · Английский — Нью-Йорк"
 },
 es:{
@@ -990,6 +1012,13 @@ es:{
  '#req [name=language] option:nth-child(11)':"Tayiko e inglés",
  '.cb-call span':"Llamar ahora",
  '.cb-req':"Solicitar",
+ '.ways span:nth-child(1)':"En persona",
+ '.ways span:nth-child(2)':"Virtual",
+ '.ways span:nth-child(3)':"Por teléfono",
+ '@#req label:nth-of-type(6)':"Modalidad",
+ '#req [name=mode] option:nth-child(1)':"En persona",
+ '#req [name=mode] option:nth-child(2)':"Virtual (video)",
+ '#req [name=mode] option:nth-child(3)':"Por teléfono",
  'footer .wrap>span:last-child':"Uzbeko · Ruso · Inglés — Nueva York"
 },
 fr:{
@@ -1145,6 +1174,13 @@ fr:{
  '#req [name=language] option:nth-child(11)':"Tadjik et anglais",
  '.cb-call span':"Appeler",
  '.cb-req':"Demander",
+ '.ways span:nth-child(1)':"En personne",
+ '.ways span:nth-child(2)':"En visio",
+ '.ways span:nth-child(3)':"Par téléphone",
+ '@#req label:nth-of-type(6)':"Format",
+ '#req [name=mode] option:nth-child(1)':"En personne",
+ '#req [name=mode] option:nth-child(2)':"En visio (vidéo)",
+ '#req [name=mode] option:nth-child(3)':"Par téléphone",
  'footer .wrap>span:last-child':"Ouzbek · Russe · Anglais — New York"
 }};
 let LANG="en"; try{ LANG=new URLSearchParams(location.search).get("lang")||localStorage.getItem("uli-lang")||"en"; }catch(e){}
@@ -1186,7 +1222,7 @@ form.addEventListener("submit", e=>{
     msg.textContent = TX["e_"+missing];
     form.elements[missing].focus(); return;
   }
-  const body = (d.urgent?"URGENT / LAST-MINUTE REQUEST\n\n":"")+"Name: "+d.name+"\nContact: "+d.contact+"\nLanguage: "+d.language+"\nProceeding: "+d.service+"\n\n"+d.details;
+  const body = (d.urgent?"URGENT / LAST-MINUTE REQUEST\n\n":"")+"Name: "+d.name+"\nContact: "+d.contact+"\nLanguage: "+d.language+"\nProceeding: "+d.service+"\nHow: "+d.mode+"\n\n"+d.details;
   location.href = "mailto:"+COMPANY.email+"?subject="+encodeURIComponent((d.urgent?"URGENT: ":"")+"Interpreter request: "+d.service+" ("+d.language+")")+"&body="+encodeURIComponent(body);
   msg.className="note"; msg.textContent = TX.opening;
 });
@@ -1287,7 +1323,7 @@ const OW=(()=>{ const el=document.querySelector("#ow"), miss=el.querySelector(".
     $$(".more li").forEach((el,i)=>el.addEventListener("click",()=>go(i+2)));
     bs[0].classList.add("on"); put(); run(); })();
   gsap.set(".hero .w>span",{yPercent:118});
-  gsap.set([".hero .eyebrow",".lead",".cta>*",".urg",".hl",".scroll"],{opacity:0,y:24});
+  gsap.set([".hero .eyebrow",".lead",".cta>*",".ways",".urg",".hl",".scroll"],{opacity:0,y:24});
   gsap.set(".felt",{opacity:0,y:60});
   gsap.set(".top",{yPercent:-100});
   intro.style.animation="none";
@@ -1302,7 +1338,7 @@ const OW=(()=>{ const el=document.querySelector("#ow"), miss=el.querySelector(".
     .to(".hero .eyebrow",{opacity:1,y:0,duration:.7,ease:"power3.out"},2.45)
     .to(".hero .w>span",{yPercent:0,duration:1.15,stagger:.075,ease:"power4.out"},2.5)
     .to(".felt",{opacity:1,y:0,duration:1.2,ease:"power3.out"},2.45)
-    .to([".lead",".cta>*",".urg",".hl",".scroll"],{opacity:1,y:0,duration:.8,stagger:.1,ease:"power3.out"},3.1)
+    .to([".lead",".cta>*",".ways",".urg",".hl",".scroll"],{opacity:1,y:0,duration:.8,stagger:.1,ease:"power3.out"},3.1)
     .add(()=>FELT.run(),2.5);
 
   /* hero sheet follows the pointer, and lays flat as you scroll away */
